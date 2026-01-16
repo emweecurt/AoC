@@ -1,0 +1,33 @@
+{
+    "collab_server" : "",
+    "contents" : "",
+    "created" : 1701417468878.000,
+    "dirty" : false,
+    "encoding" : "",
+    "folds" : "",
+    "hash" : "0",
+    "id" : "E261C6A0",
+    "lastKnownWriteTime" : 140686758208648,
+    "last_content_update" : 1701417468878,
+    "path" : null,
+    "project_path" : null,
+    "properties" : {
+        "cacheKey" : "2A5756B7",
+        "caption" : "trim",
+        "contentUrl" : "grid_resource/gridviewer.html?env=&obj=trim&cache_key=2A5756B7",
+        "displayedObservations" : 1000,
+        "environment" : "",
+        "expression" : "trim",
+        "object" : "trim",
+        "preview" : 0,
+        "totalObservations" : 1000,
+        "variables" : 2
+    },
+    "read_only" : false,
+    "read_only_alternatives" : [
+    ],
+    "relative_order" : 4,
+    "source_on_save" : false,
+    "source_window" : "",
+    "type" : "r_dataframe"
+}

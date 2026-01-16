@@ -1,0 +1,1001 @@
+"","V1","first","last","combined","first_digit.start","first_digit.end","last_digit.start","last_digit.end","first_str.start","first_str.end","last_str.start","last_str.end","first_sub","last_sub","first_str_num","last_str_num","final_first.start","final_first.end","final_last.start","final_last.end","final_combined.start","final_combined.end"
+"1","2xjzgsjzfhzhm1",2,1,21, 1, 1,14,14,NA,NA,NA,NA,NA,NA,NA,NA,2,2,1,1,21,21
+"2","qhklfjd39rpjxhqtftwopfvrrj2eight",3,2,32, 8, 8,27,27,18,20,28,32,"two","eig", 2, 8,3,3,8,8,38,38
+"3","95btwo",9,5,95, 1, 1, 2, 2, 4, 6, 4, 6,"two","two", 2, 2,9,9,2,2,92,92
+"4","lfsqldnf3onenplgfxdjzjjnpzfxnineseven",3,3,33, 9, 9, 9, 9,10,12,33,37,"one","sev", 1, 7,3,3,7,7,37,37
+"5","five7fouronesevenpfsrmszpc",7,7,77, 5, 5, 5, 5, 1, 4,13,17,"fiv","sev", 5, 7,5,5,7,7,57,57
+"6","xcsfkjqvln2tpm",2,2,22,11,11,11,11,NA,NA,NA,NA,NA,NA,NA,NA,2,2,2,2,22,22
+"7","ncjtcdb625two9",6,9,69, 8, 8,14,14,11,13,11,13,"two","two", 2, 2,6,6,9,9,69,69
+"8","6srtj3gfghkdtmfzseven",6,3,63, 1, 1, 6, 6,17,21,17,21,"sev","sev", 7, 7,6,6,7,7,67,67
+"9","three4fournineone",4,4,44, 6, 6, 6, 6, 1, 5,15,17,"thr","one", 3, 1,3,3,1,1,31,31
+"10","pcpsxmkhdgsix25six6ngzsqzdcrb",2,6,26,14,14,19,19,11,13,16,18,"six","six", 6, 6,6,6,6,6,66,66
+"11","1sixdzhbjvnvgcxmsrlkb9xbjk7t2",1,2,12, 1, 1,29,29, 2, 4, 2, 4,"six","six", 6, 6,1,1,2,2,12,12
+"12","dsxnfkjn2vtwofivethree2",2,2,22, 9, 9,23,23,11,13,18,22,"two","thr", 2, 3,2,2,2,2,22,22
+"13","qfbp2tpgvsxm",2,2,22, 5, 5, 5, 5,NA,NA,NA,NA,NA,NA,NA,NA,2,2,2,2,22,22
+"14","kvbhsseven2rkbllhrhvsevenfour2vf",2,2,22,11,11,30,30, 6,10,26,29,"sev","fou", 7, 4,7,7,2,2,72,72
+"15","bqbtzbtt3",3,3,33, 9, 9, 9, 9,NA,NA,NA,NA,NA,NA,NA,NA,3,3,3,3,33,33
+"16","ninek6",6,6,66, 6, 6, 6, 6, 1, 4, 1, 4,"nin","nin", 9, 9,9,9,6,6,96,96
+"17","3fivebvqhvhlvz",3,3,33, 1, 1, 1, 1, 2, 5, 2, 5,"fiv","fiv", 5, 5,3,3,5,5,35,35
+"18","two68jxfnqlzfkninenine8",6,8,68, 4, 4,23,23, 1, 3,19,22,"two","nin", 2, 9,2,2,8,8,28,28
+"19","vhckhhhb2sixtftjtdjf2nine",2,2,22, 9, 9,21,21,10,12,22,25,"six","nin", 6, 9,2,2,9,9,29,29
+"20","4jc",4,4,44, 1, 1, 1, 1,NA,NA,NA,NA,NA,NA,NA,NA,4,4,4,4,44,44
+"21","3sevenxlxfnpk",3,3,33, 1, 1, 1, 1, 2, 6, 2, 6,"sev","sev", 7, 7,3,3,7,7,37,37
+"22","5sjfive",5,5,55, 1, 1, 1, 1, 4, 7, 4, 7,"fiv","fiv", 5, 5,5,5,5,5,55,55
+"23","c8bvlkdq283rqfftj",8,3,83, 2, 2,11,11,NA,NA,NA,NA,NA,NA,NA,NA,8,8,3,3,83,83
+"24","8eight1threehhvmnlft",8,1,81, 1, 1, 7, 7, 2, 6, 8,12,"eig","thr", 8, 3,8,8,3,3,83,83
+"25","4sixmfcronelzcpnfourlgdbkgt",4,4,44, 1, 1, 1, 1, 2, 4,17,20,"six","fou", 6, 4,4,4,4,4,44,44
+"26","hntcjmppp9fmntwokx2",9,2,92,10,10,19,19,14,16,14,16,"two","two", 2, 2,9,9,2,2,92,92
+"27","24mkgr6mx9n4",2,4,24, 1, 1,12,12,NA,NA,NA,NA,NA,NA,NA,NA,2,2,4,4,24,24
+"28","cksfkrdmdcmnbmkgk3two4",3,4,34,18,18,22,22,19,21,19,21,"two","two", 2, 2,3,3,4,4,34,34
+"29","twosixthreefivelq3nine",3,3,33,18,18,18,18, 1, 3,19,22,"two","nin", 2, 9,2,2,9,9,29,29
+"30","njmrtr6fmldninevcbtxr42",6,2,62, 7, 7,23,23,12,15,12,15,"nin","nin", 9, 9,6,6,2,2,62,62
+"31","eightfrdrczdxrcrfxh6",6,6,66,20,20,20,20, 1, 5, 1, 5,"eig","eig", 8, 8,8,8,6,6,86,86
+"32","8sevenonefmfqhtx8lk",8,8,88, 1, 1,17,17, 2, 6, 7, 9,"sev","one", 7, 1,8,8,8,8,88,88
+"33","lnoneight8twodg",8,8,88,10,10,10,10, 3, 5,11,13,"one","two", 1, 2,1,1,2,2,12,12
+"34","tszrcb7tvvhfive4",7,4,74, 7, 7,16,16,12,15,12,15,"fiv","fiv", 5, 5,7,7,4,4,74,74
+"35","nknphprtv67fivehqlfournine2jk",6,2,62,10,10,27,27,12,15,23,26,"fiv","nin", 5, 9,6,6,2,2,62,62
+"36","9eightszgdhftggrktkzbsmnhtwonekh",9,9,99, 1, 1, 1, 1, 2, 6,28,30,"eig","one", 8, 1,9,9,1,1,91,91
+"37","1onefzkgf2two417",1,7,17, 1, 1,16,16, 2, 4,11,13,"one","two", 1, 2,1,1,7,7,17,17
+"38","77fivepsmmpp",7,7,77, 1, 1, 2, 2, 3, 6, 3, 6,"fiv","fiv", 5, 5,7,7,5,5,75,75
+"39","bnine7vmttgmdskc",7,7,77, 6, 6, 6, 6, 2, 5, 2, 5,"nin","nin", 9, 9,9,9,7,7,97,97
+"40","6tnsixclbvkhmsp",6,6,66, 1, 1, 1, 1, 4, 6, 4, 6,"six","six", 6, 6,6,6,6,6,66,66
+"41","ggreightwo1mnsbzmxsdcdrhhg5one",1,5,15,11,11,27,27, 4, 8,28,30,"eig","one", 8, 1,8,8,1,1,81,81
+"42","ninetwo6qtbklgb2",6,2,62, 8, 8,16,16, 1, 4, 5, 7,"nin","two", 9, 2,9,9,2,2,92,92
+"43","four8fmfxmr",8,8,88, 5, 5, 5, 5, 1, 4, 1, 4,"fou","fou", 4, 4,4,4,8,8,48,48
+"44","threetxfrsevenvfdgrtsixtwofsq7",7,7,77,30,30,30,30, 1, 5,24,26,"thr","two", 3, 2,3,3,7,7,37,37
+"45","hqxlseven53",5,3,53,10,10,11,11, 5, 9, 5, 9,"sev","sev", 7, 7,7,7,3,3,73,73
+"46","vxqq24eight6",2,6,26, 5, 5,12,12, 7,11, 7,11,"eig","eig", 8, 8,2,2,6,6,26,26
+"47","7psxpgxmkpzkzeight3",7,3,73, 1, 1,19,19,14,18,14,18,"eig","eig", 8, 8,7,7,3,3,73,73
+"48","9four7",9,7,97, 1, 1, 6, 6, 2, 5, 2, 5,"fou","fou", 4, 4,9,9,7,7,97,97
+"49","stwoone4eightwoj",4,4,44, 8, 8, 8, 8, 2, 4,13,15,"two","two", 2, 2,2,2,2,2,22,22
+"50","one38",3,8,38, 4, 4, 5, 5, 1, 3, 1, 3,"one","one", 1, 1,1,1,8,8,18,18
+"51","9cjlrgrgpfjeighteightdcpjhzbjqcdthree",9,9,99, 1, 1, 1, 1,12,16,33,37,"eig","thr", 8, 3,9,9,3,3,93,93
+"52","rqfone2",2,2,22, 7, 7, 7, 7, 4, 6, 4, 6,"one","one", 1, 1,1,1,2,2,12,12
+"53","dvkxhvkgxcfivescjcnqqnnine2tthreecptkgxmzjsbzdrhk",2,2,22,27,27,27,27,11,14,29,33,"fiv","thr", 5, 3,5,5,3,3,53,53
+"54","5lhprmg8two7two3",5,3,53, 1, 1,16,16, 9,11,13,15,"two","two", 2, 2,5,5,3,3,53,53
+"55","5lvtg5sevennine2zrrmghf4seven",5,4,54, 1, 1,24,24, 7,11,25,29,"sev","sev", 7, 7,5,5,7,7,57,57
+"56","fourfive97sevensevensixcsffnlcbtjk",9,7,97, 9, 9,10,10, 1, 4,21,23,"fou","six", 4, 6,4,4,6,6,46,46
+"57","onesixoneninesixnbkf5xpsgsmpvdsdsqdvpjjzp",5,5,55,21,21,21,21, 1, 3,14,16,"one","six", 1, 6,1,1,5,5,15,15
+"58","nineb321mgkpqjqjqh",3,1,31, 6, 6, 8, 8, 1, 4, 1, 4,"nin","nin", 9, 9,9,9,1,1,91,91
+"59","seven2cstttkvkmpssflkxjmbnvthreefour",2,2,22, 6, 6, 6, 6, 1, 5,33,36,"sev","fou", 7, 4,7,7,4,4,74,74
+"60","six1bmcjbhdgqm6kgzsxbgdqnjqf3four6",1,6,16, 4, 4,34,34, 1, 3,30,33,"six","fou", 6, 4,6,6,6,6,66,66
+"61","zchkfjxsllkncz175",1,5,15,15,15,17,17,NA,NA,NA,NA,NA,NA,NA,NA,1,1,5,5,15,15
+"62","vsveightwo8",8,8,88,11,11,11,11, 4, 8, 8,10,"eig","two", 8, 2,8,8,8,8,88,88
+"63","fourbtrnfdp2four5",2,5,25,12,12,17,17, 1, 4,13,16,"fou","fou", 4, 4,4,4,5,5,45,45
+"64","13dtf8769",1,9,19, 1, 1, 9, 9,NA,NA,NA,NA,NA,NA,NA,NA,1,1,9,9,19,19
+"65","6qfvvdqdrtstwothree4seven8vszpseven",6,8,68, 1, 1,26,26,12,14,31,35,"two","sev", 2, 7,6,6,7,7,67,67
+"66","7rgzpxfbczk1fivetwo4two9nine",7,9,79, 1, 1,24,24,13,16,25,28,"fiv","nin", 5, 9,7,7,9,9,79,79
+"67","3sksmfxn",3,3,33, 1, 1, 1, 1,NA,NA,NA,NA,NA,NA,NA,NA,3,3,3,3,33,33
+"68","16ninetwonqqmptq",1,6,16, 1, 1, 2, 2, 3, 6, 7, 9,"nin","two", 9, 2,1,1,2,2,12,12
+"69","9five4fckzssxsvpzbvlktjzcninethree",9,4,94, 1, 1, 6, 6, 2, 5,30,34,"fiv","thr", 5, 3,9,9,3,3,93,93
+"70","3threel889bvbcgvl",3,9,39, 1, 1,10,10, 2, 6, 2, 6,"thr","thr", 3, 3,3,3,9,9,39,39
+"71","threetzzjntxlsd2klrjfnbg87",2,7,27,16,16,26,26, 1, 5, 1, 5,"thr","thr", 3, 3,3,3,7,7,37,37
+"72","3two3qrrdbkbk",3,3,33, 1, 1, 5, 5, 2, 4, 2, 4,"two","two", 2, 2,3,3,3,3,33,33
+"73","29oneightt",2,9,29, 1, 1, 2, 2, 3, 5, 5, 9,"one","eig", 1, 8,2,2,8,8,28,28
+"74","7mkpfchstjt7mshqht4fivesix",7,4,74, 1, 1,19,19,20,23,24,26,"fiv","six", 5, 6,7,7,6,6,76,76
+"75","tvmqndvsix875nine8",8,8,88,11,11,18,18, 8,10,14,17,"six","nin", 6, 9,6,6,8,8,68,68
+"76","vg7477ninecpnrvnine7",7,7,77, 3, 3,20,20, 7,10,16,19,"nin","nin", 9, 9,7,7,7,7,77,77
+"77","seveneightmknlqjlstx4zjjrpbhjhnnc8",4,8,48,21,21,34,34, 1, 5, 6,10,"sev","eig", 7, 8,7,7,8,8,78,78
+"78","8qklthreetwo7tlmrfzvtwo7zvccc",8,7,87, 1, 1,24,24, 5, 9,21,23,"thr","two", 3, 2,8,8,7,7,87,87
+"79","6one1dpstqpmfbhst",6,1,61, 1, 1, 5, 5, 2, 4, 2, 4,"one","one", 1, 1,6,6,1,1,61,61
+"80","sixfourfourseven6rzdkfour",6,6,66,17,17,17,17, 1, 3,22,25,"six","fou", 6, 4,6,6,4,4,64,64
+"81","6eighttbltmntb8",6,8,68, 1, 1,15,15, 2, 6, 2, 6,"eig","eig", 8, 8,6,6,8,8,68,68
+"82","seven72cqslvzpgj",7,2,72, 6, 6, 7, 7, 1, 5, 1, 5,"sev","sev", 7, 7,7,7,2,2,72,72
+"83","jpvrsgfhtwo5nfc1cgxdrdrbfnseven",5,1,51,12,12,16,16, 9,11,27,31,"two","sev", 2, 7,2,2,7,7,27,27
+"84","four1ninezlhqxtsgfzsevenhspvmxrtztzgtmseven5",1,5,15, 5, 5,44,44, 1, 4,39,43,"fou","sev", 4, 7,4,4,5,5,45,45
+"85","foursixzjvgjgsevensvkd5",5,5,55,23,23,23,23, 1, 4,14,18,"fou","sev", 4, 7,4,4,5,5,45,45
+"86","seven121fivefgxhdfive",1,1,11, 6, 6, 8, 8, 1, 5,18,21,"sev","fiv", 7, 5,7,7,5,5,75,75
+"87","twoh8",8,8,88, 5, 5, 5, 5, 1, 3, 1, 3,"two","two", 2, 2,2,2,8,8,28,28
+"88","ghhtttxqgr95",9,5,95,11,11,12,12,NA,NA,NA,NA,NA,NA,NA,NA,9,9,5,5,95,95
+"89","zkpklcjbjlr2",2,2,22,12,12,12,12,NA,NA,NA,NA,NA,NA,NA,NA,2,2,2,2,22,22
+"90","nine2mtrdcbrbntrdqninevbkbfg35lnpx",2,5,25, 5, 5,30,30, 1, 4,19,22,"nin","nin", 9, 9,9,9,5,5,95,95
+"91","nineninesix68pcvsdnns",6,8,68,12,12,13,13, 1, 4, 9,11,"nin","six", 9, 6,9,9,8,8,98,98
+"92","rf16one7",1,7,17, 3, 3, 8, 8, 5, 7, 5, 7,"one","one", 1, 1,1,1,7,7,17,17
+"93","seven276",2,6,26, 6, 6, 8, 8, 1, 5, 1, 5,"sev","sev", 7, 7,7,7,6,6,76,76
+"94","sixseven1",1,1,11, 9, 9, 9, 9, 1, 3, 4, 8,"six","sev", 6, 7,6,6,1,1,61,61
+"95","qjxseven9six",9,9,99, 9, 9, 9, 9, 4, 8,10,12,"sev","six", 7, 6,7,7,6,6,76,76
+"96","7c9xvhgmpf41",7,1,71, 1, 1,12,12,NA,NA,NA,NA,NA,NA,NA,NA,7,7,1,1,71,71
+"97","dlzpvdpxseven9nine",9,9,99,14,14,14,14, 9,13,15,18,"sev","nin", 7, 9,7,7,9,9,79,79
+"98","mlmlqrpn4twofivesbmhdbcsixtwo",4,4,44, 9, 9, 9, 9,10,12,27,29,"two","two", 2, 2,4,4,2,2,42,42
+"99","ld74txfzksr5qconenine",7,5,75, 3, 3,12,12,15,17,18,21,"one","nin", 1, 9,7,7,9,9,79,79
+"100","six7djcdrtk7chktrh88",7,8,78, 4, 4,20,20, 1, 3, 1, 3,"six","six", 6, 6,6,6,8,8,68,68
+"101","2seven7jtrbhznt",2,7,27, 1, 1, 7, 7, 2, 6, 2, 6,"sev","sev", 7, 7,2,2,7,7,27,27
+"102","1eighthnhchsevenfive",1,1,11, 1, 1, 1, 1, 2, 6,17,20,"eig","fiv", 8, 5,1,1,5,5,15,15
+"103","qdhscpeight8",8,8,88,12,12,12,12, 7,11, 7,11,"eig","eig", 8, 8,8,8,8,8,88,88
+"104","12gnxzzm",1,2,12, 1, 1, 2, 2,NA,NA,NA,NA,NA,NA,NA,NA,1,1,2,2,12,12
+"105","k7fourmhcfkggt8919np",7,9,79, 2, 2,18,18, 3, 6, 3, 6,"fou","fou", 4, 4,7,7,9,9,79,79
+"106","8zljspvnmlx6four",8,6,86, 1, 1,12,12,13,16,13,16,"fou","fou", 4, 4,8,8,4,4,84,84
+"107","36twofivethreeptbdrfqzbz7qbjm",3,7,37, 1, 1,25,25, 3, 5,10,14,"two","thr", 2, 3,3,3,7,7,37,37
+"108","bxkbjbzgone3ldhlnhxfcf7btkktspxrtqkxqfdmlqgqvgclb",3,7,37,12,12,23,23, 9,11, 9,11,"one","one", 1, 1,1,1,7,7,17,17
+"109","sevenfourmdrxseven2z2fiveone",2,2,22,19,19,21,21, 1, 5,26,28,"sev","one", 7, 1,7,7,1,1,71,71
+"110","8bbprzqrqn",8,8,88, 1, 1, 1, 1,NA,NA,NA,NA,NA,NA,NA,NA,8,8,8,8,88,88
+"111","twofivethree95mpqclhfkzlsix",9,5,95,13,13,14,14, 1, 3,25,27,"two","six", 2, 6,2,2,6,6,26,26
+"112","gpfjflrkc96tmsix6dxjnfive",9,6,96,10,10,17,17,14,16,22,25,"six","fiv", 6, 5,9,9,5,5,95,95
+"113","qzeight6",6,6,66, 8, 8, 8, 8, 3, 7, 3, 7,"eig","eig", 8, 8,8,8,6,6,86,86
+"114","five5zlthgqjntwotqmnnsd",5,5,55, 5, 5, 5, 5, 1, 4,14,16,"fiv","two", 5, 2,5,5,2,2,52,52
+"115","eight6nbpvfour4kzkvbzrxcmkh",6,4,64, 6, 6,15,15, 1, 5,11,14,"eig","fou", 8, 4,8,8,4,4,84,84
+"116","fdkrxdckqbpsklz64fourones8",6,8,68,16,16,26,26,18,21,22,24,"fou","one", 4, 1,6,6,8,8,68,68
+"117","5qpldkhltl",5,5,55, 1, 1, 1, 1,NA,NA,NA,NA,NA,NA,NA,NA,5,5,5,5,55,55
+"118","27xldkbqbnmrrbqkhmksvk",2,7,27, 1, 1, 2, 2,NA,NA,NA,NA,NA,NA,NA,NA,2,2,7,7,27,27
+"119","pjoneightknpcgkkv7cbknrhfdmtdm8",7,8,78,18,18,31,31, 3, 5, 5, 9,"one","eig", 1, 8,1,1,8,8,18,18
+"120","432xsixvvktflzxone",4,2,42, 1, 1, 3, 3, 5, 7,16,18,"six","one", 6, 1,4,4,1,1,41,41
+"121","35fouronemzzszfqppllgchsjjnine",3,5,35, 1, 1, 2, 2, 3, 6,27,30,"fou","nin", 4, 9,3,3,9,9,39,39
+"122","qgcnzcbvsxbtn6lthreenineone",6,6,66,14,14,14,14,16,20,25,27,"thr","one", 3, 1,6,6,1,1,61,61
+"123","two2fourkdgbfb",2,2,22, 4, 4, 4, 4, 1, 3, 5, 8,"two","fou", 2, 4,2,2,4,4,24,24
+"124","fzkmbtvnvj5bzfgvxv3nineknpqzznzmf",5,3,53,11,11,19,19,20,23,20,23,"nin","nin", 9, 9,5,5,9,9,59,59
+"125","9mkqtmlnpzt282dgkmvlsonefourthree",9,2,92, 1, 1,14,14,22,24,29,33,"one","thr", 1, 3,9,9,3,3,93,93
+"126","mcqhpkhonethreeninesevenfdsggqnlfcnrft3frqzkscft",3,3,33,39,39,39,39, 8,10,20,24,"one","sev", 1, 7,1,1,3,3,13,13
+"127","847",8,7,87, 1, 1, 3, 3,NA,NA,NA,NA,NA,NA,NA,NA,8,8,7,7,87,87
+"128","gsxvvr6tghfbxxghgv6lplf",6,6,66, 7, 7,19,19,NA,NA,NA,NA,NA,NA,NA,NA,6,6,6,6,66,66
+"129","fqzgkxkbmkpbhpvpdprmlhsngc5",5,5,55,27,27,27,27,NA,NA,NA,NA,NA,NA,NA,NA,5,5,5,5,55,55
+"130","qeightwo2threecrjjtv9fourbthree",2,9,29, 9, 9,21,21, 2, 6,27,31,"eig","thr", 8, 3,8,8,3,3,83,83
+"131","2eightdcbgfdqzk",2,2,22, 1, 1, 1, 1, 2, 6, 2, 6,"eig","eig", 8, 8,2,2,8,8,28,28
+"132","fourtwothree5tdzpzfxkpjmlkzzrf",5,5,55,13,13,13,13, 1, 4, 8,12,"fou","thr", 4, 3,4,4,5,5,45,45
+"133","seven633",6,3,63, 6, 6, 8, 8, 1, 5, 1, 5,"sev","sev", 7, 7,7,7,3,3,73,73
+"134","8mldn",8,8,88, 1, 1, 1, 1,NA,NA,NA,NA,NA,NA,NA,NA,8,8,8,8,88,88
+"135","eightmg7dvjzbngkxmnxdctjtdffive97zpjrjqvp",7,7,77, 8, 8,33,33, 1, 5,28,31,"eig","fiv", 8, 5,8,8,7,7,87,87
+"136","sixfournineone38eighteight",3,8,38,15,15,16,16, 1, 3,22,26,"six","eig", 6, 8,6,6,8,8,68,68
+"137","8mngs412",8,2,82, 1, 1, 8, 8,NA,NA,NA,NA,NA,NA,NA,NA,8,8,2,2,82,82
+"138","3fivefourtwo7five",3,7,37, 1, 1,13,13, 2, 5,14,17,"fiv","fiv", 5, 5,3,3,5,5,35,35
+"139","7sevenjfkcf7rvone8xjdvsc",7,8,78, 1, 1,18,18, 2, 6,15,17,"sev","one", 7, 1,7,7,8,8,78,78
+"140","tljcrzngfdsqctfour6hsnljsxrqdzd",6,6,66,19,19,19,19,15,18,15,18,"fou","fou", 4, 4,4,4,6,6,46,46
+"141","csix7hnkhds4four67",7,7,77, 5, 5,18,18, 2, 4,13,16,"six","fou", 6, 4,6,6,7,7,67,67
+"142","3cxrlqcnseven4twox3",3,3,33, 1, 1,19,19, 9,13,15,17,"sev","two", 7, 2,3,3,3,3,33,33
+"143","rtwonerxcnpqdnzksvzmmndcjlzq2nine6ntfzjdqnrjeight",2,6,26,29,29,34,34, 2, 4,45,49,"two","eig", 2, 8,2,2,8,8,28,28
+"144","zbqgrvvvblggbghtfx98",9,8,98,19,19,20,20,NA,NA,NA,NA,NA,NA,NA,NA,9,9,8,8,98,98
+"145","three2zcpspgtq77vqtgpcxkvq8",2,8,28, 6, 6,27,27, 1, 5, 1, 5,"thr","thr", 3, 3,3,3,8,8,38,38
+"146","94zksixnvbxrllxln",9,4,94, 1, 1, 2, 2, 5, 7, 5, 7,"six","six", 6, 6,9,9,6,6,96,96
+"147","1eightrctknxkmv9jtwoeight",1,9,19, 1, 1,16,16, 2, 6,21,25,"eig","eig", 8, 8,1,1,8,8,18,18
+"148","2onenine5eight58",2,8,28, 1, 1,16,16, 2, 4,10,14,"one","eig", 1, 8,2,2,8,8,28,28
+"149","four2five",2,2,22, 5, 5, 5, 5, 1, 4, 6, 9,"fou","fiv", 4, 5,4,4,5,5,45,45
+"150","6fourfiveeight",6,6,66, 1, 1, 1, 1, 2, 5,10,14,"fou","eig", 4, 8,6,6,8,8,68,68
+"151","pbfourlzdl4",4,4,44,11,11,11,11, 3, 6, 3, 6,"fou","fou", 4, 4,4,4,4,4,44,44
+"152","4onejrltvhxprhlzctrqzbz5fourseven6",4,6,46, 1, 1,34,34, 2, 4,29,33,"one","sev", 1, 7,4,4,6,6,46,46
+"153","hlsdjlleightdcmdj8jdg",8,8,88,18,18,18,18, 8,12, 8,12,"eig","eig", 8, 8,8,8,8,8,88,88
+"154","eightbfkgvbxxm6",6,6,66,15,15,15,15, 1, 5, 1, 5,"eig","eig", 8, 8,8,8,6,6,86,86
+"155","sixseven9hmhchsmqhhtrdftcfivetz",9,9,99, 9, 9, 9, 9, 1, 3,26,29,"six","fiv", 6, 5,6,6,5,5,65,65
+"156","mq4five2fsdhzn",4,2,42, 3, 3, 8, 8, 4, 7, 4, 7,"fiv","fiv", 5, 5,4,4,2,2,42,42
+"157","ceight3mncgnineeight8dkqrjjtmc",3,8,38, 7, 7,21,21, 2, 6,16,20,"eig","eig", 8, 8,8,8,8,8,88,88
+"158","onefour7eightsix",7,7,77, 8, 8, 8, 8, 1, 3,14,16,"one","six", 1, 6,1,1,6,6,16,16
+"159","seven4fqsjk38fhbmn9fgzzcc",4,9,49, 6, 6,19,19, 1, 5, 1, 5,"sev","sev", 7, 7,7,7,9,9,79,79
+"160","9cmb5ninenjsppthpnine5",9,5,95, 1, 1,22,22, 6, 9,18,21,"nin","nin", 9, 9,9,9,5,5,95,95
+"161","qghtvpsqpxptoneljvstwo8lpqcbgtqvjmpq",8,8,88,23,23,23,23,13,15,20,22,"one","two", 1, 2,1,1,8,8,18,18
+"162","onelq85dlqpx8",8,8,88, 6, 6,13,13, 1, 3, 1, 3,"one","one", 1, 1,1,1,8,8,18,18
+"163","1threetzsxqtndvhqn",1,1,11, 1, 1, 1, 1, 2, 6, 2, 6,"thr","thr", 3, 3,1,1,3,3,13,13
+"164","lqdvkonebqjqj9",9,9,99,14,14,14,14, 6, 8, 6, 8,"one","one", 1, 1,1,1,9,9,19,19
+"165","3six6",3,6,36, 1, 1, 5, 5, 2, 4, 2, 4,"six","six", 6, 6,3,3,6,6,36,36
+"166","9two9sixeight776",9,6,96, 1, 1,16,16, 2, 4, 9,13,"two","eig", 2, 8,9,9,6,6,96,96
+"167","scrrprfkblkplgqzzqb2",2,2,22,20,20,20,20,NA,NA,NA,NA,NA,NA,NA,NA,2,2,2,2,22,22
+"168","18vcrhxb4b",1,4,14, 1, 1, 9, 9,NA,NA,NA,NA,NA,NA,NA,NA,1,1,4,4,14,14
+"169","three8nine",8,8,88, 6, 6, 6, 6, 1, 5, 7,10,"thr","nin", 3, 9,3,3,9,9,39,39
+"170","1khkncj8fivefourthree2",1,2,12, 1, 1,22,22, 9,12,17,21,"fiv","thr", 5, 3,1,1,2,2,12,12
+"171","ninetwo8tbbsfmkqtt51five",8,1,81, 8, 8,20,20, 1, 4,21,24,"nin","fiv", 9, 5,9,9,5,5,95,95
+"172","66one88",6,8,68, 1, 1, 7, 7, 3, 5, 3, 5,"one","one", 1, 1,6,6,8,8,68,68
+"173","ninempgbhpm6seven34",6,4,64,12,12,19,19, 1, 4,13,17,"nin","sev", 9, 7,9,9,4,4,94,94
+"174","eightthreetwo4threetwo",4,4,44,14,14,14,14, 1, 5,20,22,"eig","two", 8, 2,8,8,2,2,82,82
+"175","vvpqkdonesevendvfrgmhhlsix91threethree",9,1,91,27,27,28,28, 7, 9,34,38,"one","thr", 1, 3,1,1,3,3,13,13
+"176","vbskcncpjxtdhqlcone6kgqpz",6,6,66,20,20,20,20,17,19,17,19,"one","one", 1, 1,1,1,6,6,16,16
+"177","54lmnnqsrm73",5,3,53, 1, 1,12,12,NA,NA,NA,NA,NA,NA,NA,NA,5,5,3,3,53,53
+"178","5mqnmvcbqnz82ninethree",5,2,52, 1, 1,13,13,14,17,18,22,"nin","thr", 9, 3,5,5,3,3,53,53
+"179","47teightthreehrhtdndrk",4,7,47, 1, 1, 2, 2, 4, 8, 9,13,"eig","thr", 8, 3,4,4,3,3,43,43
+"180","fft2foursrdhxkzfourv",2,2,22, 4, 4, 4, 4, 5, 8,16,19,"fou","fou", 4, 4,2,2,4,4,24,24
+"181","tbeight48759eight9twonenl",4,9,49, 8, 8,18,18, 3, 7,21,23,"eig","one", 8, 1,8,8,1,1,81,81
+"182","3sfkvkmvbbm9four9cbjzgllfl",3,9,39, 1, 1,17,17,13,16,13,16,"fou","fou", 4, 4,3,3,9,9,39,39
+"183","sixqhxeightone7tlsd",7,7,77,15,15,15,15, 1, 3,12,14,"six","one", 6, 1,6,6,7,7,67,67
+"184","22zmllbhcptwo",2,2,22, 1, 1, 2, 2,11,13,11,13,"two","two", 2, 2,2,2,2,2,22,22
+"185","dqxdjrkmnvkbsxc3ztbseven",3,3,33,16,16,16,16,20,24,20,24,"sev","sev", 7, 7,3,3,7,7,37,37
+"186","oneeight6dcphmnrfltfour",6,6,66, 9, 9, 9, 9, 1, 3,20,23,"one","fou", 1, 4,1,1,4,4,14,14
+"187","mgxzcfsevenfour4six",4,4,44,16,16,16,16, 7,11,17,19,"sev","six", 7, 6,7,7,6,6,76,76
+"188","sixb8six34gqjtlcq",8,4,84, 5, 5,10,10, 1, 3, 6, 8,"six","six", 6, 6,6,6,4,4,64,64
+"189","fiveseventhreexfblvxgkplvbrgpfive1onesix",1,1,11,34,34,34,34, 1, 4,38,40,"fiv","six", 5, 6,5,5,6,6,56,56
+"190","one3mgqphj5",3,5,35, 4, 4,11,11, 1, 3, 1, 3,"one","one", 1, 1,1,1,5,5,15,15
+"191","7fpzxmmxgnb5",7,5,75, 1, 1,12,12,NA,NA,NA,NA,NA,NA,NA,NA,7,7,5,5,75,75
+"192","jbshclzone3oneseven117dkzzdxdd",3,7,37,11,11,22,22, 8,10,15,19,"one","sev", 1, 7,1,1,7,7,17,17
+"193","56five1",5,1,51, 1, 1, 7, 7, 3, 6, 3, 6,"fiv","fiv", 5, 5,5,5,1,1,51,51
+"194","jeightwo1ninemxtvgl717pbv1mqs",1,1,11, 9, 9,26,26, 2, 6,10,13,"eig","nin", 8, 9,8,8,1,1,81,81
+"195","3six36",3,6,36, 1, 1, 6, 6, 2, 4, 2, 4,"six","six", 6, 6,3,3,6,6,36,36
+"196","35mlzjsgxxtg",3,5,35, 1, 1, 2, 2,NA,NA,NA,NA,NA,NA,NA,NA,3,3,5,5,35,35
+"197","hmmjgonehjqdcqkh1gskjrmfour7",1,7,17,17,17,28,28, 6, 8,24,27,"one","fou", 1, 4,1,1,7,7,17,17
+"198","eightfiverqbb3",3,3,33,14,14,14,14, 1, 5, 6, 9,"eig","fiv", 8, 5,8,8,3,3,83,83
+"199","sixtdkfbglhbjbvthreejsd8tglkrsfktcjt",8,8,88,24,24,24,24, 1, 3,16,20,"six","thr", 6, 3,6,6,8,8,68,68
+"200","1eight2mgxrgbbb3",1,3,13, 1, 1,16,16, 2, 6, 2, 6,"eig","eig", 8, 8,1,1,3,3,13,13
+"201","zzqxvtthreepf3eighttwoonefive",3,3,33,14,14,14,14, 7,11,26,29,"thr","fiv", 3, 5,3,3,5,5,35,35
+"202","vjnxhl4threetwokj",4,4,44, 7, 7, 7, 7, 8,12,13,15,"thr","two", 3, 2,4,4,2,2,42,42
+"203","oneqddgbbqtzsonenxkeightvx7",7,7,77,27,27,27,27, 1, 3,20,24,"one","eig", 1, 8,1,1,7,7,17,17
+"204","nine24",2,4,24, 5, 5, 6, 6, 1, 4, 1, 4,"nin","nin", 9, 9,9,9,4,4,94,94
+"205","ftwone2",2,2,22, 7, 7, 7, 7, 2, 4, 4, 6,"two","one", 2, 1,2,2,2,2,22,22
+"206","53twonehx",5,3,53, 1, 1, 2, 2, 3, 5, 5, 7,"two","one", 2, 1,5,5,1,1,51,51
+"207","two7three4fourhbgninenkvxjjsz",7,4,74, 4, 4,10,10, 1, 3,18,21,"two","nin", 2, 9,2,2,9,9,29,29
+"208","7five62ninefour",7,2,72, 1, 1, 7, 7, 2, 5,12,15,"fiv","fou", 5, 4,7,7,4,4,74,74
+"209","53nine7lqthree4",5,4,54, 1, 1,15,15, 3, 6,10,14,"nin","thr", 9, 3,5,5,4,4,54,54
+"210","1six1jn",1,1,11, 1, 1, 5, 5, 2, 4, 2, 4,"six","six", 6, 6,1,1,1,1,11,11
+"211","five5drcjvbgdxzonefourfjdkfive",5,5,55, 5, 5, 5, 5, 1, 4,27,30,"fiv","fiv", 5, 5,5,5,5,5,55,55
+"212","6onecfninesqfdtxmdhmfvlhbsjv9eight",6,9,69, 1, 1,29,29, 2, 4,30,34,"one","eig", 1, 8,6,6,8,8,68,68
+"213","5dqmfmqbdfdjvpl",5,5,55, 1, 1, 1, 1,NA,NA,NA,NA,NA,NA,NA,NA,5,5,5,5,55,55
+"214","qxkqfjshdone2zrmdsts",2,2,22,13,13,13,13,10,12,10,12,"one","one", 1, 1,1,1,2,2,12,12
+"215","1qrvnf8zvfour",1,8,18, 1, 1, 7, 7,10,13,10,13,"fou","fou", 4, 4,1,1,4,4,14,14
+"216","dht2",2,2,22, 4, 4, 4, 4,NA,NA,NA,NA,NA,NA,NA,NA,2,2,2,2,22,22
+"217","4twoqdrshn87vxldzvnkn1five",4,1,41, 1, 1,22,22, 2, 4,23,26,"two","fiv", 2, 5,4,4,5,5,45,45
+"218","4nineh",4,4,44, 1, 1, 1, 1, 2, 5, 2, 5,"nin","nin", 9, 9,4,4,9,9,49,49
+"219","zctqdcfbseven6three58lzscrpsbb2",6,2,62,14,14,31,31, 9,13,15,19,"sev","thr", 7, 3,7,7,2,2,72,72
+"220","fzmndhssmm3jdzlfourshjkmjkv53gvssnvzsz",3,3,33,11,11,29,29,16,19,16,19,"fou","fou", 4, 4,3,3,3,3,33,33
+"221","five2qkxtfkj3sixshpnzdcjhlcmksnv",2,3,23, 5, 5,13,13, 1, 4,14,16,"fiv","six", 5, 6,5,5,6,6,56,56
+"222","bskcmljnq69",6,9,69,10,10,11,11,NA,NA,NA,NA,NA,NA,NA,NA,6,6,9,9,69,69
+"223","psxkxqztb3xsctsk6qvldjdzzqmgqcxncx2btqxh",3,2,32,10,10,35,35,NA,NA,NA,NA,NA,NA,NA,NA,3,3,2,2,32,32
+"224","onetwosixttghndtzx8",8,8,88,19,19,19,19, 1, 3, 7, 9,"one","six", 1, 6,1,1,8,8,18,18
+"225","8twocmnfmslsheighthtxsgjddm",8,8,88, 1, 1, 1, 1, 2, 4,14,18,"two","eig", 2, 8,8,8,8,8,88,88
+"226","fnvkqndfqmhgscnvq31kvvftxbzhtgzxqtngvqseven",3,1,31,18,18,19,19,39,43,39,43,"sev","sev", 7, 7,3,3,7,7,37,37
+"227","7sevenkhhvtvsbrvcvm8zksvgcfrkgfourtzjvpqstckmmlzz",7,8,78, 1, 1,20,20, 2, 6,31,34,"sev","fou", 7, 4,7,7,4,4,74,74
+"228","7hkfiveeightpjhone",7,7,77, 1, 1, 1, 1, 4, 7,16,18,"fiv","one", 5, 1,7,7,1,1,71,71
+"229","8zptwoonemrninefive3spxrlhr",8,3,83, 1, 1,20,20, 4, 6,16,19,"two","fiv", 2, 5,8,8,3,3,83,83
+"230","3qvjknqcnngpkninecgsbp3sevenfnpvrcltj",3,3,33, 1, 1,23,23,14,17,24,28,"nin","sev", 9, 7,3,3,7,7,37,37
+"231","qztwo8678",8,8,88, 6, 6, 9, 9, 3, 5, 3, 5,"two","two", 2, 2,2,2,8,8,28,28
+"232","bxkj959dntcpzv",9,9,99, 5, 5, 7, 7,NA,NA,NA,NA,NA,NA,NA,NA,9,9,9,9,99,99
+"233","4one4",4,4,44, 1, 1, 5, 5, 2, 4, 2, 4,"one","one", 1, 1,4,4,4,4,44,44
+"234","lstwone347nine",3,7,37, 8, 8,10,10, 3, 5,11,14,"two","nin", 2, 9,2,2,9,9,29,29
+"235","ff79krfbjttqp4seven1",7,1,71, 3, 3,20,20,15,19,15,19,"sev","sev", 7, 7,7,7,1,1,71,71
+"236","gjtlbgxdqt7eightsix",7,7,77,11,11,11,11,12,16,17,19,"eig","six", 8, 6,7,7,6,6,76,76
+"237","8fivefour82threetwo",8,2,82, 1, 1,11,11, 2, 5,17,19,"fiv","two", 5, 2,8,8,2,2,82,82
+"238","1zjxthree4",1,4,14, 1, 1,10,10, 5, 9, 5, 9,"thr","thr", 3, 3,1,1,4,4,14,14
+"239","szgx6fivefour12",6,2,62, 5, 5,15,15, 6, 9,10,13,"fiv","fou", 5, 4,6,6,2,2,62,62
+"240","557dspnfzhmlh",5,7,57, 1, 1, 3, 3,NA,NA,NA,NA,NA,NA,NA,NA,5,5,7,7,57,57
+"241","5hnfour",5,5,55, 1, 1, 1, 1, 4, 7, 4, 7,"fou","fou", 4, 4,5,5,4,4,54,54
+"242","847zzkrtjlb",8,7,87, 1, 1, 3, 3,NA,NA,NA,NA,NA,NA,NA,NA,8,8,7,7,87,87
+"243","82six",8,2,82, 1, 1, 2, 2, 3, 5, 3, 5,"six","six", 6, 6,8,8,6,6,86,86
+"244","xlnhrcksv3fourzl",3,3,33,10,10,10,10,11,14,11,14,"fou","fou", 4, 4,3,3,4,4,34,34
+"245","2ninetwo8ninelhnsbseven9",2,9,29, 1, 1,24,24, 2, 5,19,23,"nin","sev", 9, 7,2,2,9,9,29,29
+"246","ccseightwo8fiveonetwo5onegkhlg",8,5,85,11,11,22,22, 4, 8,23,25,"eig","one", 8, 1,8,8,1,1,81,81
+"247","eightp2onegrmfsnine5one",2,5,25, 7, 7,20,20, 1, 5,21,23,"eig","one", 8, 1,8,8,1,1,81,81
+"248","4five9xnmlldfive",4,9,49, 1, 1, 6, 6, 2, 5,13,16,"fiv","fiv", 5, 5,4,4,5,5,45,45
+"249","five636",6,6,66, 5, 5, 7, 7, 1, 4, 1, 4,"fiv","fiv", 5, 5,5,5,6,6,56,56
+"250","fivesix29",2,9,29, 8, 8, 9, 9, 1, 4, 5, 7,"fiv","six", 5, 6,5,5,9,9,59,59
+"251","34dsbtmlhgggzkqxs7",3,7,37, 1, 1,18,18,NA,NA,NA,NA,NA,NA,NA,NA,3,3,7,7,37,37
+"252","twothreesmgjch93mcdndsn",9,3,93,15,15,16,16, 1, 3, 4, 8,"two","thr", 2, 3,2,2,3,3,23,23
+"253","cmnmtzjnmtggseven1tjsshnktffive72",1,2,12,18,18,33,33,13,17,28,31,"sev","fiv", 7, 5,7,7,2,2,72,72
+"254","7xcbpsix6m",7,6,76, 1, 1, 9, 9, 6, 8, 6, 8,"six","six", 6, 6,7,7,6,6,76,76
+"255","7fourthree",7,7,77, 1, 1, 1, 1, 2, 5, 6,10,"fou","thr", 4, 3,7,7,3,3,73,73
+"256","7cxnzthree",7,7,77, 1, 1, 1, 1, 6,10, 6,10,"thr","thr", 3, 3,7,7,3,3,73,73
+"257","5eightthree3lpvlfk",5,3,53, 1, 1,12,12, 2, 6, 7,11,"eig","thr", 8, 3,5,5,3,3,53,53
+"258","4rdnp",4,4,44, 1, 1, 1, 1,NA,NA,NA,NA,NA,NA,NA,NA,4,4,4,4,44,44
+"259","one6gmpjfouronettbbjdqsxn",6,6,66, 4, 4, 4, 4, 1, 3,13,15,"one","one", 1, 1,1,1,1,1,11,11
+"260","6xtcv",6,6,66, 1, 1, 1, 1,NA,NA,NA,NA,NA,NA,NA,NA,6,6,6,6,66,66
+"261","dpspd1cb2onegxsgdtcsix",1,2,12, 6, 6, 9, 9,10,12,20,22,"one","six", 1, 6,1,1,6,6,16,16
+"262","1eightpseven",1,1,11, 1, 1, 1, 1, 2, 6, 8,12,"eig","sev", 8, 7,1,1,7,7,17,17
+"263","ntczqmrclm2",2,2,22,11,11,11,11,NA,NA,NA,NA,NA,NA,NA,NA,2,2,2,2,22,22
+"264","six7nineeight1",7,1,71, 4, 4,14,14, 1, 3, 9,13,"six","eig", 6, 8,6,6,1,1,61,61
+"265","qrndlfour9bhbmlgj6",9,6,96,10,10,18,18, 6, 9, 6, 9,"fou","fou", 4, 4,4,4,6,6,46,46
+"266","52vhnxvngjjkzt",5,2,52, 1, 1, 2, 2,NA,NA,NA,NA,NA,NA,NA,NA,5,5,2,2,52,52
+"267","nine8six",8,8,88, 5, 5, 5, 5, 1, 4, 6, 8,"nin","six", 9, 6,9,9,6,6,96,96
+"268","3seventhreesixfpmpbjninesix",3,3,33, 1, 1, 1, 1, 2, 6,25,27,"sev","six", 7, 6,3,3,6,6,36,36
+"269","seightwoseven4sevenppdnk7",4,7,47,14,14,25,25, 2, 6,15,19,"eig","sev", 8, 7,8,8,7,7,87,87
+"270","lnxeightbhxfmdrxcbjzx9sixnine",9,9,99,22,22,22,22, 4, 8,26,29,"eig","nin", 8, 9,8,8,9,9,89,89
+"271","8ptdmjrd21zrnt1one",8,1,81, 1, 1,15,15,16,18,16,18,"one","one", 1, 1,8,8,1,1,81,81
+"272","one1dmbfournine2",1,2,12, 4, 4,16,16, 1, 3,12,15,"one","nin", 1, 9,1,1,2,2,12,12
+"273","25five748",2,8,28, 1, 1, 9, 9, 3, 6, 3, 6,"fiv","fiv", 5, 5,2,2,8,8,28,28
+"274","266eightwom",2,6,26, 1, 1, 3, 3, 4, 8, 8,10,"eig","two", 8, 2,2,2,2,2,22,22
+"275","zxfxjn32threelxmqnlcvnknzbn3",3,3,33, 7, 7,28,28, 9,13, 9,13,"thr","thr", 3, 3,3,3,3,3,33,33
+"276","lqmjm2onezseven",2,2,22, 6, 6, 6, 6, 7, 9,11,15,"one","sev", 1, 7,2,2,7,7,27,27
+"277","sphlhbbz14sixtwosix",1,4,14, 9, 9,10,10,11,13,17,19,"six","six", 6, 6,1,1,6,6,16,16
+"278","sixr9llqxb4",9,4,94, 5, 5,11,11, 1, 3, 1, 3,"six","six", 6, 6,6,6,4,4,64,64
+"279","tnnhlmsix314mqvdlxfour4",3,4,34,10,10,23,23, 7, 9,19,22,"six","fou", 6, 4,6,6,4,4,64,64
+"280","threenjxgtthreethreeeight14one",1,4,14,26,26,27,27, 1, 5,28,30,"thr","one", 3, 1,3,3,1,1,31,31
+"281","1fivetwo",1,1,11, 1, 1, 1, 1, 2, 5, 6, 8,"fiv","two", 5, 2,1,1,2,2,12,12
+"282","hhhtkpvhvg8",8,8,88,11,11,11,11,NA,NA,NA,NA,NA,NA,NA,NA,8,8,8,8,88,88
+"283","31cslxxzgbktjtwotrzs1one",3,1,31, 1, 1,21,21,14,16,22,24,"two","one", 2, 1,3,3,1,1,31,31
+"284","twoseven9",9,9,99, 9, 9, 9, 9, 1, 3, 4, 8,"two","sev", 2, 7,2,2,9,9,29,29
+"285","4fivenine9332",4,2,42, 1, 1,13,13, 2, 5, 6, 9,"fiv","nin", 5, 9,4,4,2,2,42,42
+"286","six35nineeightwok",3,5,35, 4, 4, 5, 5, 1, 3,14,16,"six","two", 6, 2,6,6,2,2,62,62
+"287","nine9fpxgqjrftwovhldfflqthree",9,9,99, 5, 5, 5, 5, 1, 4,25,29,"nin","thr", 9, 3,9,9,3,3,93,93
+"288","434four5threetpcs",4,5,45, 1, 1, 8, 8, 4, 7, 9,13,"fou","thr", 4, 3,4,4,3,3,43,43
+"289","ql52kzzgnsgll",5,2,52, 3, 3, 4, 4,NA,NA,NA,NA,NA,NA,NA,NA,5,5,2,2,52,52
+"290","onex5145",5,5,55, 5, 5, 8, 8, 1, 3, 1, 3,"one","one", 1, 1,1,1,5,5,15,15
+"291","gsppnkx1",1,1,11, 8, 8, 8, 8,NA,NA,NA,NA,NA,NA,NA,NA,1,1,1,1,11,11
+"292","22six",2,2,22, 1, 1, 2, 2, 3, 5, 3, 5,"six","six", 6, 6,2,2,6,6,26,26
+"293","zjbbqnbhsdfourmk19sixone",1,9,19,17,17,18,18,11,14,22,24,"fou","one", 4, 1,4,4,1,1,41,41
+"294","six3onesevensixvnsixone7",3,7,37, 4, 4,24,24, 1, 3,21,23,"six","one", 6, 1,6,6,7,7,67,67
+"295","seventhreefive8",8,8,88,15,15,15,15, 1, 5,11,14,"sev","fiv", 7, 5,7,7,8,8,78,78
+"296","four62four7eightseventwo",6,7,67, 5, 5,11,11, 1, 4,22,24,"fou","two", 4, 2,4,4,2,2,42,42
+"297","2three5jtzmtxhqxhsixxlkmptshb",2,5,25, 1, 1, 7, 7, 2, 6,18,20,"thr","six", 3, 6,2,2,6,6,26,26
+"298","five3lklnccst1dstgvnprktgcnseven",3,1,31, 5, 5,14,14, 1, 4,28,32,"fiv","sev", 5, 7,5,5,7,7,57,57
+"299","sevenfour52",5,2,52,10,10,11,11, 1, 5, 6, 9,"sev","fou", 7, 4,7,7,2,2,72,72
+"300","hfxkkbcfpcgzfqsv1three68three",1,8,18,17,17,24,24,18,22,25,29,"thr","thr", 3, 3,1,1,3,3,13,13
+"301","lnqrcdpglf2ksqddhp",2,2,22,11,11,11,11,NA,NA,NA,NA,NA,NA,NA,NA,2,2,2,2,22,22
+"302","13onenbmqvpqsbbf",1,3,13, 1, 1, 2, 2, 3, 5, 3, 5,"one","one", 1, 1,1,1,1,1,11,11
+"303","1bfive",1,1,11, 1, 1, 1, 1, 3, 6, 3, 6,"fiv","fiv", 5, 5,1,1,5,5,15,15
+"304","1dmnlscgvfdqrf",1,1,11, 1, 1, 1, 1,NA,NA,NA,NA,NA,NA,NA,NA,1,1,1,1,11,11
+"305","bvtwonettkzzxpb4",4,4,44,16,16,16,16, 3, 5, 5, 7,"two","one", 2, 1,2,2,4,4,24,24
+"306","5two2t7",5,7,57, 1, 1, 7, 7, 2, 4, 2, 4,"two","two", 2, 2,5,5,7,7,57,57
+"307","t7djkh",7,7,77, 2, 2, 2, 2,NA,NA,NA,NA,NA,NA,NA,NA,7,7,7,7,77,77
+"308","63t86nlhfgqgnrghqone1",6,1,61, 1, 1,21,21,18,20,18,20,"one","one", 1, 1,6,6,1,1,61,61
+"309","one89eightlmztkcjjnonefive",8,9,89, 4, 4, 5, 5, 1, 3,23,26,"one","fiv", 1, 5,1,1,5,5,15,15
+"310","7twosjmcrlcfqr29lfkrjz",7,9,79, 1, 1,16,16, 2, 4, 2, 4,"two","two", 2, 2,7,7,9,9,79,79
+"311","1nine5four",1,5,15, 1, 1, 6, 6, 2, 5, 7,10,"nin","fou", 9, 4,1,1,4,4,14,14
+"312","xxjbmsvfxb8",8,8,88,11,11,11,11,NA,NA,NA,NA,NA,NA,NA,NA,8,8,8,8,88,88
+"313","nxvrvcqkbseven99rbzbdp641",9,1,91,15,15,25,25,10,14,10,14,"sev","sev", 7, 7,7,7,1,1,71,71
+"314","56fdpx",5,6,56, 1, 1, 2, 2,NA,NA,NA,NA,NA,NA,NA,NA,5,5,6,6,56,56
+"315","skszhkqdtonesixth5eight",5,5,55,18,18,18,18,10,12,19,23,"one","eig", 1, 8,1,1,8,8,18,18
+"316","ninetwo8jqbtwokbhzvv4fiveoneightxb",8,4,84, 8, 8,21,21, 1, 4,28,32,"nin","eig", 9, 8,9,9,8,8,98,98
+"317","1threemfcblxjljdtone",1,1,11, 1, 1, 1, 1, 2, 6,18,20,"thr","one", 3, 1,1,1,1,1,11,11
+"318","fsfgncxvcmszn2pzspkkgqvfxlnbzgjr1",2,1,21,14,14,33,33,NA,NA,NA,NA,NA,NA,NA,NA,2,2,1,1,21,21
+"319","rrxhnslrkeightgcsbcgdbkplzxbmmlxsn5sfp66",5,6,56,35,35,40,40,10,14,10,14,"eig","eig", 8, 8,8,8,6,6,86,86
+"320","foureight3",3,3,33,10,10,10,10, 1, 4, 5, 9,"fou","eig", 4, 8,4,4,3,3,43,43
+"321","5rplrmrjtjcfnct9sixfourzptmffrpthree",5,9,59, 1, 1,16,16,17,19,32,36,"six","thr", 6, 3,5,5,3,3,53,53
+"322","mld6ztzninesixfour4",6,4,64, 4, 4,19,19, 8,11,15,18,"nin","fou", 9, 4,6,6,4,4,64,64
+"323","twohbbxmthljpkqthtcgtt8",8,8,88,23,23,23,23, 1, 3, 1, 3,"two","two", 2, 2,2,2,8,8,28,28
+"324","ltvgmqgsix89",8,9,89,11,11,12,12, 8,10, 8,10,"six","six", 6, 6,6,6,9,9,69,69
+"325","6khclqhcvdz24eightseven",6,4,64, 1, 1,13,13,14,18,19,23,"eig","sev", 8, 7,6,6,7,7,67,67
+"326","6prb",6,6,66, 1, 1, 1, 1,NA,NA,NA,NA,NA,NA,NA,NA,6,6,6,6,66,66
+"327","nhsjqtnk6bqzhzvldlcgsmkq1twobfqzm",6,1,61, 9, 9,25,25,26,28,26,28,"two","two", 2, 2,6,6,2,2,62,62
+"328","tfivehmdtxqlsevenzxt1ckjbnttgqctwo4",1,4,14,21,21,35,35, 2, 5,32,34,"fiv","two", 5, 2,5,5,4,4,54,54
+"329","ghnjjmtlvfive9znltjfskfnl3vdcjkvqcdplvdmckmfgxq",9,3,93,14,14,26,26,10,13,10,13,"fiv","fiv", 5, 5,5,5,3,3,53,53
+"330","ztvvbbjx3",3,3,33, 9, 9, 9, 9,NA,NA,NA,NA,NA,NA,NA,NA,3,3,3,3,33,33
+"331","6jhsrszlpsh",6,6,66, 1, 1, 1, 1,NA,NA,NA,NA,NA,NA,NA,NA,6,6,6,6,66,66
+"332","4fhtrctvrgmfhdjqvqp8sixnnftggrzlgs2",4,2,42, 1, 1,35,35,21,23,21,23,"six","six", 6, 6,4,4,2,2,42,42
+"333","bvlqxnjbbjgtfpslpspvpl7jsjlrdfiveeight88",7,8,78,23,23,40,40,30,33,34,38,"fiv","eig", 5, 8,7,7,8,8,78,78
+"334","fsvcxvlc74sevenltx37sevenlbq",7,7,77, 9, 9,20,20,11,15,21,25,"sev","sev", 7, 7,7,7,7,7,77,77
+"335","fourfivetgkqz5cgj4",5,4,54,14,14,18,18, 1, 4, 5, 8,"fou","fiv", 4, 5,4,4,4,4,44,44
+"336","cnrjtfvht74nptvh",7,4,74,10,10,11,11,NA,NA,NA,NA,NA,NA,NA,NA,7,7,4,4,74,74
+"337","oneldnoneone745dhvqnvmlfj",7,5,75,13,13,15,15, 1, 3,10,12,"one","one", 1, 1,1,1,5,5,15,15
+"338","2trhmdcpnreight",2,2,22, 1, 1, 1, 1,11,15,11,15,"eig","eig", 8, 8,2,2,8,8,28,28
+"339","dshghlkjzh1kv",1,1,11,11,11,11,11,NA,NA,NA,NA,NA,NA,NA,NA,1,1,1,1,11,11
+"340","threexzkssrxlzzpxsjzbbtthree7",7,7,77,29,29,29,29, 1, 5,24,28,"thr","thr", 3, 3,3,3,7,7,37,37
+"341","eightdsqrdllssxv7sevendttwo3three",7,3,73,17,17,28,28, 1, 5,29,33,"eig","thr", 8, 3,8,8,3,3,83,83
+"342","stz6five9four",6,9,69, 4, 4, 9, 9, 5, 8,10,13,"fiv","fou", 5, 4,6,6,4,4,64,64
+"343","jfbfgvfgmvlhjv94",9,4,94,15,15,16,16,NA,NA,NA,NA,NA,NA,NA,NA,9,9,4,4,94,94
+"344","rcncncfcqsevenjdrtctbbsznpct48cbbxseven",4,8,48,29,29,30,30,10,14,35,39,"sev","sev", 7, 7,7,7,7,7,77,77
+"345","ninevjxzk2two",2,2,22,10,10,10,10, 1, 4,11,13,"nin","two", 9, 2,9,9,2,2,92,92
+"346","1qgdcpslvqhjzbgtsbnzcd",1,1,11, 1, 1, 1, 1,NA,NA,NA,NA,NA,NA,NA,NA,1,1,1,1,11,11
+"347","kmlzbndds8fivegfdgpfivetwo63",8,3,83,10,10,28,28,11,14,24,26,"fiv","two", 5, 2,8,8,3,3,83,83
+"348","66mkeightnine1rvfnine4",6,4,64, 1, 1,22,22, 5, 9,18,21,"eig","nin", 8, 9,6,6,4,4,64,64
+"349","nine82",8,2,82, 5, 5, 6, 6, 1, 4, 1, 4,"nin","nin", 9, 9,9,9,2,2,92,92
+"350","58ntpkdssixnntjlgfkxq",5,8,58, 1, 1, 2, 2, 9,11, 9,11,"six","six", 6, 6,5,5,6,6,56,56
+"351","2jxqttctsxthreepnxsfive",2,2,22, 1, 1, 1, 1,11,15,20,23,"thr","fiv", 3, 5,2,2,5,5,25,25
+"352","fivekvfkqpc28foursixptgbpfm6",2,6,26,12,12,28,28, 1, 4,18,20,"fiv","six", 5, 6,5,5,6,6,56,56
+"353","6twofourslqbzlcsmf",6,6,66, 1, 1, 1, 1, 2, 4, 5, 8,"two","fou", 2, 4,6,6,4,4,64,64
+"354","five4vmdl",4,4,44, 5, 5, 5, 5, 1, 4, 1, 4,"fiv","fiv", 5, 5,5,5,4,4,54,54
+"355","thx5six",5,5,55, 4, 4, 4, 4, 5, 7, 5, 7,"six","six", 6, 6,5,5,6,6,56,56
+"356","5hfnsqhvcfgckcseven3jgdtkkv",5,3,53, 1, 1,20,20,15,19,15,19,"sev","sev", 7, 7,5,5,3,3,53,53
+"357","seven6eight65five99",6,9,69, 6, 6,19,19, 1, 5,14,17,"sev","fiv", 7, 5,7,7,9,9,79,79
+"358","hplrgdqrjtonesevenseven4z65eight",4,5,45,24,24,27,27,11,13,28,32,"one","eig", 1, 8,1,1,8,8,18,18
+"359","khkts8hcsfvhvqjv9eightnine48",8,8,88, 6, 6,28,28,18,22,23,26,"eig","nin", 8, 9,8,8,8,8,88,88
+"360","pqxztthreeninelxhcxkjclk2",2,2,22,25,25,25,25, 6,10,11,14,"thr","nin", 3, 9,3,3,2,2,32,32
+"361","sixrmfpj6nine4zx",6,4,64, 9, 9,14,14, 1, 3,10,13,"six","nin", 6, 9,6,6,4,4,64,64
+"362","9xtvxkxpjv9",9,9,99, 1, 1,11,11,NA,NA,NA,NA,NA,NA,NA,NA,9,9,9,9,99,99
+"363","cmtggbrckmmzffncttxsevenhphmhfgjsr85",8,5,85,35,35,36,36,20,24,20,24,"sev","sev", 7, 7,7,7,5,5,75,75
+"364","83s4",8,4,84, 1, 1, 4, 4,NA,NA,NA,NA,NA,NA,NA,NA,8,8,4,4,84,84
+"365","26fivefivethreemstzpncmhfm",2,6,26, 1, 1, 2, 2, 3, 6,11,15,"fiv","thr", 5, 3,2,2,3,3,23,23
+"366","87eightfourgvmmfbknineone",8,7,87, 1, 1, 2, 2, 3, 7,23,25,"eig","one", 8, 1,8,8,1,1,81,81
+"367","bdxg2zszhcgtvtseventhmbvfive",2,2,22, 5, 5, 5, 5,15,19,25,28,"sev","fiv", 7, 5,2,2,5,5,25,25
+"368","zeight8",8,8,88, 7, 7, 7, 7, 2, 6, 2, 6,"eig","eig", 8, 8,8,8,8,8,88,88
+"369","eight78dcnq4jtz",7,4,74, 6, 6,12,12, 1, 5, 1, 5,"eig","eig", 8, 8,8,8,4,4,84,84
+"370","67csrthree",6,7,67, 1, 1, 2, 2, 6,10, 6,10,"thr","thr", 3, 3,6,6,3,3,63,63
+"371","3vqxtwonerts",3,3,33, 1, 1, 1, 1, 5, 7, 7, 9,"two","one", 2, 1,3,3,1,1,31,31
+"372","1five3",1,3,13, 1, 1, 6, 6, 2, 5, 2, 5,"fiv","fiv", 5, 5,1,1,3,3,13,13
+"373","sevensixfournineksxkz9bkbgcrjjjhnineeight",9,9,99,22,22,22,22, 1, 5,37,41,"sev","eig", 7, 8,7,7,8,8,78,78
+"374","8seven29",8,9,89, 1, 1, 8, 8, 2, 6, 2, 6,"sev","sev", 7, 7,8,8,9,9,89,89
+"375","9394",9,4,94, 1, 1, 4, 4,NA,NA,NA,NA,NA,NA,NA,NA,9,9,4,4,94,94
+"376","pkqxvl9vbjmqblrksjqcshpzpfrfouroneeightnine",9,9,99, 7, 7, 7, 7,28,31,40,43,"fou","nin", 4, 9,9,9,9,9,99,99
+"377","heightwolgpplrbnhrgdkrk25crttkkzkbt",2,5,25,24,24,25,25, 2, 6, 6, 8,"eig","two", 8, 2,8,8,5,5,85,85
+"378","6659eighttwoone",6,9,69, 1, 1, 4, 4, 5, 9,13,15,"eig","one", 8, 1,6,6,1,1,61,61
+"379","55lzqzng2dmtpq45",5,5,55, 1, 1,16,16,NA,NA,NA,NA,NA,NA,NA,NA,5,5,5,5,55,55
+"380","512gpmqpsqfive9eight",5,9,59, 1, 1,15,15,11,14,16,20,"fiv","eig", 5, 8,5,5,8,8,58,58
+"381","eightsnxz58zrbh8fiveeight",5,8,58,10,10,16,16, 1, 5,21,25,"eig","eig", 8, 8,8,8,8,8,88,88
+"382","six893ninerrxzj",8,3,83, 4, 4, 6, 6, 1, 3, 7,10,"six","nin", 6, 9,6,6,9,9,69,69
+"383","twoflrzzcgninefqqlmmzzqgnjrcxcfour5ninetlcmc",5,5,55,35,35,35,35, 1, 3,36,39,"two","nin", 2, 9,2,2,9,9,29,29
+"384","tmfkbgcssdcmkthmx1seven",1,1,11,18,18,18,18,19,23,19,23,"sev","sev", 7, 7,1,1,7,7,17,17
+"385","6three9fourmdpzj",6,9,69, 1, 1, 7, 7, 2, 6, 8,11,"thr","fou", 3, 4,6,6,4,4,64,64
+"386","mgprpn68",6,8,68, 7, 7, 8, 8,NA,NA,NA,NA,NA,NA,NA,NA,6,6,8,8,68,68
+"387","xssxrtpntlkppxp958rzd2nine8",9,8,98,16,16,27,27,23,26,23,26,"nin","nin", 9, 9,9,9,8,8,98,98
+"388","fx15twoeighttfjlcglnbptwo66",1,6,16, 3, 3,27,27, 5, 7,23,25,"two","two", 2, 2,1,1,6,6,16,16
+"389","threeseven522",5,2,52,11,11,13,13, 1, 5, 6,10,"thr","sev", 3, 7,3,3,2,2,32,32
+"390","xrjpstjr2",2,2,22, 9, 9, 9, 9,NA,NA,NA,NA,NA,NA,NA,NA,2,2,2,2,22,22
+"391","6eight1742oneighthhj",6,2,62, 1, 1,10,10, 2, 6,13,17,"eig","eig", 8, 8,6,6,8,8,68,68
+"392","1ddfkgjrxfzrhnxtnvfqxdv4",1,4,14, 1, 1,24,24,NA,NA,NA,NA,NA,NA,NA,NA,1,1,4,4,14,14
+"393","8hlcxdpkrnrgfzmsschlhcbndkcvdszgqntl",8,8,88, 1, 1, 1, 1,NA,NA,NA,NA,NA,NA,NA,NA,8,8,8,8,88,88
+"394","five154sixfourqgffh",1,4,14, 5, 5, 7, 7, 1, 4,11,14,"fiv","fou", 5, 4,5,5,4,4,54,54
+"395","5rsvtzgrvq1slrlgqksone6lns",5,6,56, 1, 1,23,23,20,22,20,22,"one","one", 1, 1,5,5,6,6,56,56
+"396","92sevenk3xfrvgddsthree4",9,4,94, 1, 1,23,23, 3, 7,18,22,"sev","thr", 7, 3,9,9,4,4,94,94
+"397","rctlcz67",6,7,67, 7, 7, 8, 8,NA,NA,NA,NA,NA,NA,NA,NA,6,6,7,7,67,67
+"398","2nmrbhnzpf7",2,7,27, 1, 1,11,11,NA,NA,NA,NA,NA,NA,NA,NA,2,2,7,7,27,27
+"399","bjmssix1sevenfour4",1,4,14, 8, 8,18,18, 5, 7,14,17,"six","fou", 6, 4,6,6,4,4,64,64
+"400","744ninefivefivejjcnpgrqxtrctwo",7,4,74, 1, 1, 3, 3, 4, 7,28,30,"nin","two", 9, 2,7,7,2,2,72,72
+"401","r4five4",4,4,44, 2, 2, 7, 7, 3, 6, 3, 6,"fiv","fiv", 5, 5,4,4,4,4,44,44
+"402","16two2",1,2,12, 1, 1, 6, 6, 3, 5, 3, 5,"two","two", 2, 2,1,1,2,2,12,12
+"403","threefn8",8,8,88, 8, 8, 8, 8, 1, 5, 1, 5,"thr","thr", 3, 3,3,3,8,8,38,38
+"404","3gmsrqtjm",3,3,33, 1, 1, 1, 1,NA,NA,NA,NA,NA,NA,NA,NA,3,3,3,3,33,33
+"405","one8tmlnlqvgfone5fivefive",8,5,85, 4, 4,17,17, 1, 3,22,25,"one","fiv", 1, 5,1,1,5,5,15,15
+"406","1spllmone9three1xsssk5",1,5,15, 1, 1,22,22, 7, 9,11,15,"one","thr", 1, 3,1,1,5,5,15,15
+"407","6rlqqblbrxh8",6,8,68, 1, 1,12,12,NA,NA,NA,NA,NA,NA,NA,NA,6,6,8,8,68,68
+"408","41qqccnsevengbbrpgcqggtlhtzqcfqzhtx",4,1,41, 1, 1, 2, 2, 8,12, 8,12,"sev","sev", 7, 7,4,4,7,7,47,47
+"409","hzfivethreenine2",2,2,22,16,16,16,16, 3, 6,12,15,"fiv","nin", 5, 9,5,5,2,2,52,52
+"410","sixeightvcm4lngvkdlpz6dstz",4,6,46,12,12,22,22, 1, 3, 4, 8,"six","eig", 6, 8,6,6,6,6,66,66
+"411","twoeight34tv1",3,1,31, 9, 9,13,13, 1, 3, 4, 8,"two","eig", 2, 8,2,2,1,1,21,21
+"412","tgqc6fqsftwoninexncjnrtcgcbrxdmnine",6,6,66, 5, 5, 5, 5,10,12,32,35,"two","nin", 2, 9,6,6,9,9,69,69
+"413","8one27ninerjt3seven",8,3,83, 1, 1,14,14, 2, 4,15,19,"one","sev", 1, 7,8,8,7,7,87,87
+"414","1sjvxlzszhhsix",1,1,11, 1, 1, 1, 1,12,14,12,14,"six","six", 6, 6,1,1,6,6,16,16
+"415","2xxmpjsfbr",2,2,22, 1, 1, 1, 1,NA,NA,NA,NA,NA,NA,NA,NA,2,2,2,2,22,22
+"416","7eight5eight5bzgdpkkpgrn",7,5,75, 1, 1,13,13, 2, 6, 8,12,"eig","eig", 8, 8,7,7,5,5,75,75
+"417","twozcrxdsix1lrxltrhvznine7twoone",1,7,17,12,12,26,26, 1, 3,30,32,"two","one", 2, 1,2,2,1,1,21,21
+"418","8qlfive8nlmthree39",8,9,89, 1, 1,18,18, 4, 7,12,16,"fiv","thr", 5, 3,8,8,9,9,89,89
+"419","4five5five7671",4,1,41, 1, 1,14,14, 2, 5, 7,10,"fiv","fiv", 5, 5,4,4,1,1,41,41
+"420","4fiveqtrngqtbpd74",4,4,44, 1, 1,17,17, 2, 5, 2, 5,"fiv","fiv", 5, 5,4,4,4,4,44,44
+"421","vbccfjhjndeight1h",1,1,11,16,16,16,16,11,15,11,15,"eig","eig", 8, 8,8,8,1,1,81,81
+"422","8kfzchkdvfgvlhqzfgseven",8,8,88, 1, 1, 1, 1,19,23,19,23,"sev","sev", 7, 7,8,8,7,7,87,87
+"423","6ninexrxsvlmmzrsevenjhzzggfcxqrvfjtnjctveight9",6,9,69, 1, 1,46,46, 2, 5,41,45,"nin","eig", 9, 8,6,6,9,9,69,69
+"424","6fourfourfourxgrgqklnpcsjbsqvhnkjfcjdhdf",6,6,66, 1, 1, 1, 1, 2, 5,10,13,"fou","fou", 4, 4,6,6,4,4,64,64
+"425","65fpnfszb3",6,3,63, 1, 1,10,10,NA,NA,NA,NA,NA,NA,NA,NA,6,6,3,3,63,63
+"426","srnhthmpseven1four3rrpznf",1,3,13,14,14,19,19, 9,13,15,18,"sev","fou", 7, 4,7,7,3,3,73,73
+"427","vgmqr9zttpdrzjfiveninesevendfive",9,9,99, 6, 6, 6, 6,15,18,29,32,"fiv","fiv", 5, 5,9,9,5,5,95,95
+"428","fournthreesevenseven72seven",7,2,72,21,21,22,22, 1, 4,23,27,"fou","sev", 4, 7,4,4,7,7,47,47
+"429","9594",9,4,94, 1, 1, 4, 4,NA,NA,NA,NA,NA,NA,NA,NA,9,9,4,4,94,94
+"430","twolhvpfzbfsfourrrcpzzshd66grxddrmkvthree",6,6,66,26,26,27,27, 1, 3,37,41,"two","thr", 2, 3,2,2,3,3,23,23
+"431","seven5twotwolpsqlbcqpthree",5,5,55, 6, 6, 6, 6, 1, 5,22,26,"sev","thr", 7, 3,7,7,3,3,73,73
+"432","29eightzjgsfmll",2,9,29, 1, 1, 2, 2, 3, 7, 3, 7,"eig","eig", 8, 8,2,2,8,8,28,28
+"433","gtkrjrsevenfbjcpjlsmqsfceightseven9",9,9,99,35,35,35,35, 7,11,30,34,"sev","sev", 7, 7,7,7,9,9,79,79
+"434","qkbntcjvfl6three9qhpcptvpkfour7b",6,7,67,11,11,31,31,12,16,27,30,"thr","fou", 3, 4,6,6,7,7,67,67
+"435","gvkhmrljmhrpj956bzxhkljpvpxltctjvvpfjtsnb",9,6,96,14,14,16,16,NA,NA,NA,NA,NA,NA,NA,NA,9,9,6,6,96,96
+"436","rcqlnpcmng6l5vfkpddeightsevenfhmxzztndq",6,5,65,11,11,13,13,20,24,25,29,"eig","sev", 8, 7,6,6,7,7,67,67
+"437","sptdrlsfxpsxff4five",4,4,44,15,15,15,15,16,19,16,19,"fiv","fiv", 5, 5,4,4,5,5,45,45
+"438","lrzhhxdrkdtbdjbsfourthreemmjjnn1",1,1,11,32,32,32,32,17,20,21,25,"fou","thr", 4, 3,4,4,1,1,41,41
+"439","9sxthreethree",9,9,99, 1, 1, 1, 1, 4, 8, 9,13,"thr","thr", 3, 3,9,9,3,3,93,93
+"440","six9fourseven4",9,4,94, 4, 4,14,14, 1, 3, 9,13,"six","sev", 6, 7,6,6,4,4,64,64
+"441","dpone9fshbbpcm8",9,8,98, 6, 6,15,15, 3, 5, 3, 5,"one","one", 1, 1,1,1,8,8,18,18
+"442","twoczqzvqkcnine6eight",6,6,66,16,16,16,16, 1, 3,17,21,"two","eig", 2, 8,2,2,8,8,28,28
+"443","qbtkgxp1fourdz",1,1,11, 8, 8, 8, 8, 9,12, 9,12,"fou","fou", 4, 4,1,1,4,4,14,14
+"444","dxrrsdbmtpnl6hfdtj",6,6,66,13,13,13,13,NA,NA,NA,NA,NA,NA,NA,NA,6,6,6,6,66,66
+"445","sixsvtwo8",8,8,88, 9, 9, 9, 9, 1, 3, 6, 8,"six","two", 6, 2,6,6,8,8,68,68
+"446","5fxdkhbgqm8fouronefive5",5,5,55, 1, 1,23,23,12,15,19,22,"fou","fiv", 4, 5,5,5,5,5,55,55
+"447","jqj6lhtbjt",6,6,66, 4, 4, 4, 4,NA,NA,NA,NA,NA,NA,NA,NA,6,6,6,6,66,66
+"448","6pdgrsdxghfkhptbjcrrjcsevenbksvmzvnninercz",6,6,66, 1, 1, 1, 1,23,27,36,39,"sev","nin", 7, 9,6,6,9,9,69,69
+"449","8rzqvh6ntlg2bfktcphztdkckjg7two",8,7,87, 1, 1,28,28,29,31,29,31,"two","two", 2, 2,8,8,2,2,82,82
+"450","fivesixnine1",1,1,11,12,12,12,12, 1, 4, 8,11,"fiv","nin", 5, 9,5,5,1,1,51,51
+"451","4beightsevenonetwothree8jx",4,8,48, 1, 1,24,24, 3, 7,19,23,"eig","thr", 8, 3,4,4,8,8,48,48
+"452","sixfourmvpk6fourtgknrjmxfftnmngjnine9",6,9,69,12,12,37,37, 1, 3,33,36,"six","nin", 6, 9,6,6,9,9,69,69
+"453","68seventwosnqsj",6,8,68, 1, 1, 2, 2, 3, 7, 8,10,"sev","two", 7, 2,6,6,2,2,62,62
+"454","g853seven7",8,7,87, 2, 2,10,10, 5, 9, 5, 9,"sev","sev", 7, 7,8,8,7,7,87,87
+"455","7ninejqslxmkxpbkxksjcjlnttslpcmsprvgnrxg",7,7,77, 1, 1, 1, 1, 2, 5, 2, 5,"nin","nin", 9, 9,7,7,9,9,79,79
+"456","jmvqrhdcctwofivev6eightone",6,6,66,18,18,18,18,10,12,24,26,"two","one", 2, 1,2,2,1,1,21,21
+"457","ninefiveseven9eighthbb7two",9,7,97,14,14,23,23, 1, 4,24,26,"nin","two", 9, 2,9,9,2,2,92,92
+"458","threethreethreerlgqzvsevenx3eight",3,3,33,28,28,28,28, 1, 5,29,33,"thr","eig", 3, 8,3,3,8,8,38,38
+"459","xbkvgdsrhknine3blt",3,3,33,15,15,15,15,11,14,11,14,"nin","nin", 9, 9,9,9,3,3,93,93
+"460","xzbcgjkkbk1two1zprpn3bcxxhlxjtx7eight",1,7,17,11,11,32,32,12,14,33,37,"two","eig", 2, 8,1,1,8,8,18,18
+"461","3tflfncljtwo9",3,9,39, 1, 1,13,13,10,12,10,12,"two","two", 2, 2,3,3,9,9,39,39
+"462","four3seven8one6",3,6,36, 5, 5,15,15, 1, 4,12,14,"fou","one", 4, 1,4,4,6,6,46,46
+"463","six7vqfive",7,7,77, 4, 4, 4, 4, 1, 3, 7,10,"six","fiv", 6, 5,6,6,5,5,65,65
+"464","ddhhgvrkzfhone8",8,8,88,15,15,15,15,12,14,12,14,"one","one", 1, 1,1,1,8,8,18,18
+"465","fqtbnbvdvbklnkmpr89twotwo4",8,4,84,18,18,26,26,20,22,23,25,"two","two", 2, 2,8,8,4,4,84,84
+"466","9two166eight4cfnsstwo",9,4,94, 1, 1,13,13, 2, 4,19,21,"two","two", 2, 2,9,9,2,2,92,92
+"467","twofive88",8,8,88, 8, 8, 9, 9, 1, 3, 4, 7,"two","fiv", 2, 5,2,2,8,8,28,28
+"468","nxpmbfiveeightqmtblmtzpjcnxnxjtwosixtwo9",9,9,99,40,40,40,40, 6, 9,37,39,"fiv","two", 5, 2,5,5,9,9,59,59
+"469","fourthreefivedone9jzhrbrzmdqkzmqzfklxq",9,9,99,18,18,18,18, 1, 4,15,17,"fou","one", 4, 1,4,4,9,9,49,49
+"470","qbgpfsvlx1eightjsevensixfour",1,1,11,10,10,10,10,11,15,25,28,"eig","fou", 8, 4,1,1,4,4,14,14
+"471","2sevenfqkeight2five",2,2,22, 1, 1,15,15, 2, 6,16,19,"sev","fiv", 7, 5,2,2,5,5,25,25
+"472","sqnsvsevenrbkhgkbhmmqjztzvn3sevennkcghqqcckp",3,3,33,28,28,28,28, 6,10,29,33,"sev","sev", 7, 7,7,7,7,7,77,77
+"473","eighthcrzxpjt1eightone",1,1,11,14,14,14,14, 1, 5,20,22,"eig","one", 8, 1,8,8,1,1,81,81
+"474","sixone2",2,2,22, 7, 7, 7, 7, 1, 3, 4, 6,"six","one", 6, 1,6,6,2,2,62,62
+"475","four56zqxr1lcmblzgdgqjnqb",5,1,51, 5, 5,11,11, 1, 4, 1, 4,"fou","fou", 4, 4,4,4,1,1,41,41
+"476","q6hdldzmjh6ninevjm9",6,9,69, 2, 2,19,19,12,15,12,15,"nin","nin", 9, 9,6,6,9,9,69,69
+"477","j82onek67",8,7,87, 2, 2, 9, 9, 4, 6, 4, 6,"one","one", 1, 1,8,8,7,7,87,87
+"478","5njnffiveshlbqpqhzt",5,5,55, 1, 1, 1, 1, 6, 9, 6, 9,"fiv","fiv", 5, 5,5,5,5,5,55,55
+"479","97nineoneightcq",9,7,97, 1, 1, 2, 2, 3, 6, 9,13,"nin","eig", 9, 8,9,9,8,8,98,98
+"480","ffivetwo41vnzhfqmrd4",4,4,44, 9, 9,20,20, 2, 5, 6, 8,"fiv","two", 5, 2,5,5,4,4,54,54
+"481","two2fiveone1nftfhvzkpltvn4three",2,4,24, 4, 4,26,26, 1, 3,27,31,"two","thr", 2, 3,2,2,3,3,23,23
+"482","twofivethree7jlsjxgjfbvnlxhb",7,7,77,13,13,13,13, 1, 3, 8,12,"two","thr", 2, 3,2,2,7,7,27,27
+"483","rmb4fourlmzgvfcsgn2five",4,2,42, 4, 4,19,19, 5, 8,20,23,"fou","fiv", 4, 5,4,4,5,5,45,45
+"484","6dthkxkcdbssixdlrb38",6,8,68, 1, 1,20,20,12,14,12,14,"six","six", 6, 6,6,6,8,8,68,68
+"485","qgbnpdpchmnnftqpeight9xlmlskqhc156drhpf",9,6,96,22,22,34,34,17,21,17,21,"eig","eig", 8, 8,8,8,6,6,86,86
+"486","sevensixsevenjqckcmg6sixxtgvrvm2sgtvrjrq",6,2,62,21,21,32,32, 1, 5,22,24,"sev","six", 7, 6,7,7,2,2,72,72
+"487","4nnhmghrqrkcmfmqxtqxncljskfvmhfmgqfour",4,4,44, 1, 1, 1, 1,35,38,35,38,"fou","fou", 4, 4,4,4,4,4,44,44
+"488","dlpqjk2fivesix7",2,7,27, 7, 7,15,15, 8,11,12,14,"fiv","six", 5, 6,2,2,7,7,27,27
+"489","onegtddk5vzgpndqp2five",5,2,52, 9, 9,18,18, 1, 3,19,22,"one","fiv", 1, 5,1,1,5,5,15,15
+"490","qsslgone4onelbnbckznrfnjmsgz",4,4,44, 9, 9, 9, 9, 6, 8,10,12,"one","one", 1, 1,1,1,1,1,11,11
+"491","pvqdbhjgqrgbqkzgpdbmvninekhvfrmpchhxm2",2,2,22,38,38,38,38,22,25,22,25,"nin","nin", 9, 9,9,9,2,2,92,92
+"492","tpxvskgzgnnvmnfncvqxxtkmm75vfgmxr4zbpdmdseven",7,4,74,26,26,34,34,41,45,41,45,"sev","sev", 7, 7,7,7,7,7,77,77
+"493","ssnqndqxsevenxztmfq64",6,4,64,20,20,21,21, 9,13, 9,13,"sev","sev", 7, 7,7,7,4,4,74,74
+"494","mcxmhtnbczdfnstjn31six",3,1,31,18,18,19,19,20,22,20,22,"six","six", 6, 6,3,3,6,6,36,36
+"495","twosixfz5jvbxxlhdklbp1",5,1,51, 9, 9,22,22, 1, 3, 4, 6,"two","six", 2, 6,2,2,1,1,21,21
+"496","five4six952",4,2,42, 5, 5,11,11, 1, 4, 6, 8,"fiv","six", 5, 6,5,5,2,2,52,52
+"497","vmnhjm3rzgglnmzj318",3,8,38, 7, 7,19,19,NA,NA,NA,NA,NA,NA,NA,NA,3,3,8,8,38,38
+"498","dcnprh12qnmmqnvhkrhtrnxs5",1,5,15, 7, 7,25,25,NA,NA,NA,NA,NA,NA,NA,NA,1,1,5,5,15,15
+"499","5b",5,5,55, 1, 1, 1, 1,NA,NA,NA,NA,NA,NA,NA,NA,5,5,5,5,55,55
+"500","mkfgxmvsixeight5",5,5,55,16,16,16,16, 8,10,11,15,"six","eig", 6, 8,6,6,5,5,65,65
+"501","crzdkbjthreeone287fourpgzqldn",2,7,27,16,16,18,18, 8,12,19,22,"thr","fou", 3, 4,3,3,4,4,34,34
+"502","2cgdd",2,2,22, 1, 1, 1, 1,NA,NA,NA,NA,NA,NA,NA,NA,2,2,2,2,22,22
+"503","seven8oneeightllqtfbdtmdnvlcsfh5",8,5,85, 6, 6,32,32, 1, 5,10,14,"sev","eig", 7, 8,7,7,5,5,75,75
+"504","4seven1zqponeeightlplm",4,1,41, 1, 1, 7, 7, 2, 6,14,18,"sev","eig", 7, 8,4,4,8,8,48,48
+"505","c7sevendvmxlfpnr6",7,6,76, 2, 2,17,17, 3, 7, 3, 7,"sev","sev", 7, 7,7,7,6,6,76,76
+"506","eightlkhjgqj6",6,6,66,13,13,13,13, 1, 5, 1, 5,"eig","eig", 8, 8,8,8,6,6,86,86
+"507","njvmgjdmx2",2,2,22,10,10,10,10,NA,NA,NA,NA,NA,NA,NA,NA,2,2,2,2,22,22
+"508","9six7",9,7,97, 1, 1, 5, 5, 2, 4, 2, 4,"six","six", 6, 6,9,9,7,7,97,97
+"509","3cfbjptcp5one8four",3,8,38, 1, 1,14,14,11,13,15,18,"one","fou", 1, 4,3,3,4,4,34,34
+"510","eight6kxc8one",6,8,68, 6, 6,10,10, 1, 5,11,13,"eig","one", 8, 1,8,8,1,1,81,81
+"511","6sevenlpbdcgbhxsixfourseven7",6,7,67, 1, 1,28,28, 2, 6,23,27,"sev","sev", 7, 7,6,6,7,7,67,67
+"512","4sixeightsix9hq",4,9,49, 1, 1,13,13, 2, 4,10,12,"six","six", 6, 6,4,4,9,9,49,49
+"513","6eightb",6,6,66, 1, 1, 1, 1, 2, 6, 2, 6,"eig","eig", 8, 8,6,6,8,8,68,68
+"514","8eight86jkrdgmxdfourthree",8,6,86, 1, 1, 8, 8, 2, 6,21,25,"eig","thr", 8, 3,8,8,3,3,83,83
+"515","4dxczptzbvjfive56eight",4,6,46, 1, 1,17,17,12,15,18,22,"fiv","eig", 5, 8,4,4,8,8,48,48
+"516","seven3threerpqhsqspsdpvxj2sevensndcxn",3,2,32, 6, 6,26,26, 1, 5,27,31,"sev","sev", 7, 7,7,7,7,7,77,77
+"517","zqcbcseventwo4gh16jksxkphgf",4,6,46,14,14,18,18, 6,10,11,13,"sev","two", 7, 2,7,7,6,6,76,76
+"518","44tfour7br",4,7,47, 1, 1, 8, 8, 4, 7, 4, 7,"fou","fou", 4, 4,4,4,7,7,47,47
+"519","five266five93seven1",2,1,21, 5, 5,19,19, 1, 4,14,18,"fiv","sev", 5, 7,5,5,1,1,51,51
+"520","prsbtlbninendbpzv5xx5",5,5,55,18,18,21,21, 8,11, 8,11,"nin","nin", 9, 9,9,9,5,5,95,95
+"521","6three2nqgtrlkfxn",6,2,62, 1, 1, 7, 7, 2, 6, 2, 6,"thr","thr", 3, 3,6,6,2,2,62,62
+"522","ninefourxkrsgshmdd78six7nine",7,7,77,19,19,24,24, 1, 4,25,28,"nin","nin", 9, 9,9,9,9,9,99,99
+"523","gnkphdvhqk74fptcqgp",7,4,74,11,11,12,12,NA,NA,NA,NA,NA,NA,NA,NA,7,7,4,4,74,74
+"524","cfdmp2",2,2,22, 6, 6, 6, 6,NA,NA,NA,NA,NA,NA,NA,NA,2,2,2,2,22,22
+"525","fzhhdclzncxmg26nineeight4",2,4,24,14,14,25,25,16,19,20,24,"nin","eig", 9, 8,2,2,4,4,24,24
+"526","seventworlcqhfq2qrfiveqqgmmzdpntfm",2,2,22,16,16,16,16, 1, 5,19,22,"sev","fiv", 7, 5,7,7,5,5,75,75
+"527","onedvsbvstdshtlzs6sixfive",6,6,66,18,18,18,18, 1, 3,22,25,"one","fiv", 1, 5,1,1,5,5,15,15
+"528","qjfbtdtcknthreeeightsix71",7,1,71,24,24,25,25,11,15,21,23,"thr","six", 3, 6,3,3,1,1,31,31
+"529","2ninesixscdxtwo",2,2,22, 1, 1, 1, 1, 2, 5,13,15,"nin","two", 9, 2,2,2,2,2,22,22
+"530","threerlpjxlzsr9qqzmfbzdtnknn2four",9,2,92,15,15,29,29, 1, 5,30,33,"thr","fou", 3, 4,3,3,4,4,34,34
+"531","8kxxljngrqsgkxcnlhrlxxfgl57fql7",8,7,87, 1, 1,31,31,NA,NA,NA,NA,NA,NA,NA,NA,8,8,7,7,87,87
+"532","vhrjlgqjnnthree4four8fivebfourffcnbghnz",4,8,48,16,16,21,21,11,15,27,30,"thr","fou", 3, 4,3,3,4,4,34,34
+"533","5jb5oneoneonebseven",5,5,55, 1, 1, 4, 4, 5, 7,15,19,"one","sev", 1, 7,5,5,7,7,57,57
+"534","kbkv3three4rgdkdzkrkk",3,4,34, 5, 5,11,11, 6,10, 6,10,"thr","thr", 3, 3,3,3,4,4,34,34
+"535","eightxhxzkbhjxsvfsjfbzghktvlqhseven2xkslcrfsgdc",2,2,22,36,36,36,36, 1, 5,31,35,"eig","sev", 8, 7,8,8,2,2,82,82
+"536","sevenone6rmkcvfour6jhvhz",6,6,66, 9, 9,19,19, 1, 5,15,18,"sev","fou", 7, 4,7,7,6,6,76,76
+"537","threenhfprcngzhcqckchphcninecmqvczqt5",5,5,55,37,37,37,37, 1, 5,25,28,"thr","nin", 3, 9,3,3,5,5,35,35
+"538","foureight6",6,6,66,10,10,10,10, 1, 4, 5, 9,"fou","eig", 4, 8,4,4,6,6,46,46
+"539","7fkrgmdrxgdkfpvxkns9",7,9,79, 1, 1,20,20,NA,NA,NA,NA,NA,NA,NA,NA,7,7,9,9,79,79
+"540","5onetwoqnp",5,5,55, 1, 1, 1, 1, 2, 4, 5, 7,"one","two", 1, 2,5,5,2,2,52,52
+"541","nine73dbfljgnninecdgxrgkdlsqzflbtwo",7,3,73, 5, 5, 6, 6, 1, 4,33,35,"nin","two", 9, 2,9,9,2,2,92,92
+"542","five3jcsevenfour8sevenjgfxkfgnlzbkb",3,8,38, 5, 5,17,17, 1, 4,18,22,"fiv","sev", 5, 7,5,5,7,7,57,57
+"543","lqtvkrfour67gdnrhkfvzgfoureightone",6,7,67,11,11,12,12, 7,10,32,34,"fou","one", 4, 1,4,4,1,1,41,41
+"544","kct1pljt8seven",1,8,18, 4, 4, 9, 9,10,14,10,14,"sev","sev", 7, 7,1,1,7,7,17,17
+"545","six269two",2,9,29, 4, 4, 6, 6, 1, 3, 7, 9,"six","two", 6, 2,6,6,2,2,62,62
+"546","64k",6,4,64, 1, 1, 2, 2,NA,NA,NA,NA,NA,NA,NA,NA,6,6,4,4,64,64
+"547","41ggbblvhs726",4,6,46, 1, 1,13,13,NA,NA,NA,NA,NA,NA,NA,NA,4,4,6,6,46,46
+"548","mbvfq5gghsxtwomngfczfdpb1seven",5,1,51, 6, 6,25,25,12,14,26,30,"two","sev", 2, 7,5,5,7,7,57,57
+"549","4ggzmdpbkrczhmmrk5",4,5,45, 1, 1,18,18,NA,NA,NA,NA,NA,NA,NA,NA,4,4,5,5,45,45
+"550","317",3,7,37, 1, 1, 3, 3,NA,NA,NA,NA,NA,NA,NA,NA,3,3,7,7,37,37
+"551","pxtgbfnfhqgncrsgtf7sixfour",7,7,77,19,19,19,19,20,22,23,26,"six","fou", 6, 4,7,7,4,4,74,74
+"552","dvqnfourcsnmcxnxq7ghmjbgmct",7,7,77,18,18,18,18, 5, 8, 5, 8,"fou","fou", 4, 4,4,4,7,7,47,47
+"553","vnskfrdcjdoneddjpkcj7fourjjlllonepxlpjkzbzfour",7,7,77,21,21,21,21,11,13,43,46,"one","fou", 1, 4,1,1,4,4,14,14
+"554","hbdjzfbvrthreekxmlkm49",4,9,49,21,21,22,22,10,14,10,14,"thr","thr", 3, 3,3,3,9,9,39,39
+"555","trptone5bpsxgl",5,5,55, 8, 8, 8, 8, 5, 7, 5, 7,"one","one", 1, 1,1,1,5,5,15,15
+"556","5one1",5,1,51, 1, 1, 5, 5, 2, 4, 2, 4,"one","one", 1, 1,5,5,1,1,51,51
+"557","sixsixfzgbninecxssl9",9,9,99,20,20,20,20, 1, 3,11,14,"six","nin", 6, 9,6,6,9,9,69,69
+"558","six7xdnsdgsix4",7,4,74, 4, 4,14,14, 1, 3,11,13,"six","six", 6, 6,6,6,4,4,64,64
+"559","fivefive84fxrzgk4eight81",8,1,81, 9, 9,24,24, 1, 4,18,22,"fiv","eig", 5, 8,5,5,1,1,51,51
+"560","zszvqhms8sstxvfz",8,8,88, 9, 9, 9, 9,NA,NA,NA,NA,NA,NA,NA,NA,8,8,8,8,88,88
+"561","3one3sixbmxbfsdbdtmh",3,3,33, 1, 1, 5, 5, 2, 4, 6, 8,"one","six", 1, 6,3,3,6,6,36,36
+"562","qnfgnjgcv6two57",6,7,67,10,10,15,15,11,13,11,13,"two","two", 2, 2,6,6,7,7,67,67
+"563","5676xzlbzk485seven",5,5,55, 1, 1,13,13,14,18,14,18,"sev","sev", 7, 7,5,5,7,7,57,57
+"564","five8dbbtpxctf",8,8,88, 5, 5, 5, 5, 1, 4, 1, 4,"fiv","fiv", 5, 5,5,5,8,8,58,58
+"565","two1gntvjr",1,1,11, 4, 4, 4, 4, 1, 3, 1, 3,"two","two", 2, 2,2,2,1,1,21,21
+"566","77one",7,7,77, 1, 1, 2, 2, 3, 5, 3, 5,"one","one", 1, 1,7,7,1,1,71,71
+"567","vlnkqvczts5tkghpvthree6krgszgx4",5,4,54,11,11,31,31,18,22,18,22,"thr","thr", 3, 3,5,5,4,4,54,54
+"568","nine2threefoureight",2,2,22, 5, 5, 5, 5, 1, 4,15,19,"nin","eig", 9, 8,9,9,8,8,98,98
+"569","foursevenhc3twofour",3,3,33,12,12,12,12, 1, 4,16,19,"fou","fou", 4, 4,4,4,4,4,44,44
+"570","9zzgqfzmfpsfn",9,9,99, 1, 1, 1, 1,NA,NA,NA,NA,NA,NA,NA,NA,9,9,9,9,99,99
+"571","ghb57sixeightwofqc",5,7,57, 4, 4, 5, 5, 6, 8,13,15,"six","two", 6, 2,5,5,2,2,52,52
+"572","6twovninejckdhmcsxkfoursix5",6,5,65, 1, 1,27,27, 2, 4,24,26,"two","six", 2, 6,6,6,5,5,65,65
+"573","oneqxljxjhnineppln419",4,9,49,19,19,21,21, 1, 3,11,14,"one","nin", 1, 9,1,1,9,9,19,19
+"574","one2zlfsxrkfourthreexl7",2,7,27, 4, 4,23,23, 1, 3,16,20,"one","thr", 1, 3,1,1,7,7,17,17
+"575","nqbtczpblq856one6",8,6,86,11,11,17,17,14,16,14,16,"one","one", 1, 1,8,8,6,6,86,86
+"576","3cxmmzlh1",3,1,31, 1, 1, 9, 9,NA,NA,NA,NA,NA,NA,NA,NA,3,3,1,1,31,31
+"577","frjsdskzk79lcxvjqqdnlqsmbpbdxrxthreeseven",7,9,79,10,10,11,11,32,36,37,41,"thr","sev", 3, 7,7,7,7,7,77,77
+"578","twoone457fivetbq4",4,4,44, 7, 7,17,17, 1, 3,10,13,"two","fiv", 2, 5,2,2,4,4,24,24
+"579","fourtvbdksxsjxzgdk77",7,7,77,19,19,20,20, 1, 4, 1, 4,"fou","fou", 4, 4,4,4,7,7,47,47
+"580","fourgbvdlpbgztwoftmkjkkmthreesix1",1,1,11,33,33,33,33, 1, 4,30,32,"fou","six", 4, 6,4,4,1,1,41,41
+"581","nhrqfbzggrskfgmnbg7sevenfzrnlxfbtc",7,7,77,19,19,19,19,20,24,20,24,"sev","sev", 7, 7,7,7,7,7,77,77
+"582","foursevenmdrnfqsn4jvnrntwo29",4,9,49,18,18,28,28, 1, 4,24,26,"fou","two", 4, 2,4,4,9,9,49,49
+"583","fivevzvszgqvqp6627zqnk",6,7,67,15,15,18,18, 1, 4, 1, 4,"fiv","fiv", 5, 5,5,5,7,7,57,57
+"584","15fcvczdlqprxjzhgbxpxs5",1,5,15, 1, 1,23,23,NA,NA,NA,NA,NA,NA,NA,NA,1,1,5,5,15,15
+"585","9fourfivejsgvnf9five",9,9,99, 1, 1,16,16, 2, 5,17,20,"fou","fiv", 4, 5,9,9,5,5,95,95
+"586","kzlndjrn8rgq",8,8,88, 9, 9, 9, 9,NA,NA,NA,NA,NA,NA,NA,NA,8,8,8,8,88,88
+"587","spfqqx3sevenoneldqnqbmspvsixfiveninezmvks",3,3,33, 7, 7, 7, 7, 8,12,33,36,"sev","nin", 7, 9,3,3,9,9,39,39
+"588","oneseven5",5,5,55, 9, 9, 9, 9, 1, 3, 4, 8,"one","sev", 1, 7,1,1,5,5,15,15
+"589","2eightfour5bqbmsnhmtfivebss",2,5,25, 1, 1,11,11, 2, 6,21,24,"eig","fiv", 8, 5,2,2,5,5,25,25
+"590","ninejnckkvseven4",4,4,44,16,16,16,16, 1, 4,11,15,"nin","sev", 9, 7,9,9,4,4,94,94
+"591","jzhfcmvb8fiveqgq18fivevlpgdnkbq",8,8,88, 9, 9,18,18,10,13,19,22,"fiv","fiv", 5, 5,8,8,5,5,85,85
+"592","67four",6,7,67, 1, 1, 2, 2, 3, 6, 3, 6,"fou","fou", 4, 4,6,6,4,4,64,64
+"593","grzpdtl9",9,9,99, 8, 8, 8, 8,NA,NA,NA,NA,NA,NA,NA,NA,9,9,9,9,99,99
+"594","lzf8fivedr2fivevbpldcone",8,2,82, 4, 4,11,11, 5, 8,22,24,"fiv","one", 5, 1,8,8,1,1,81,81
+"595","nine4bdfptdffgkssltwopl",4,4,44, 5, 5, 5, 5, 1, 4,19,21,"nin","two", 9, 2,9,9,2,2,92,92
+"596","eightlvgfhfbsqrdjrskqkprdlltnzzpfhnczsonetwo5eight",5,5,55,45,45,45,45, 1, 5,46,50,"eig","eig", 8, 8,8,8,8,8,88,88
+"597","7xqfgzglblftvsqqbgpfmthreesix9jfl2",7,2,72, 1, 1,34,34,22,26,27,29,"thr","six", 3, 6,7,7,2,2,72,72
+"598","eightgngsvqvrhgmvhtqhbpdeightfour6",6,6,66,34,34,34,34, 1, 5,30,33,"eig","fou", 8, 4,8,8,6,6,86,86
+"599","1bqvpnggbdrfoureightxmclfpfqgjssrpflnzl",1,1,11, 1, 1, 1, 1,12,15,16,20,"fou","eig", 4, 8,1,1,8,8,18,18
+"600","eightfive1qvhhthk9ninetwo",1,9,19,10,10,18,18, 1, 5,23,25,"eig","two", 8, 2,8,8,2,2,82,82
+"601","six36fourfivefivezsvndsl5four",3,5,35, 4, 4,25,25, 1, 3,26,29,"six","fou", 6, 4,6,6,4,4,64,64
+"602","jnpzplgbqf6tlzpsgvzhtnkdvhzhbvhps5",6,5,65,11,11,34,34,NA,NA,NA,NA,NA,NA,NA,NA,6,6,5,5,65,65
+"603","cldz3bfpvdxjmc",3,3,33, 5, 5, 5, 5,NA,NA,NA,NA,NA,NA,NA,NA,3,3,3,3,33,33
+"604","dpponeseven48sevennineeightrkn",4,8,48,12,12,13,13, 4, 6,23,27,"one","eig", 1, 8,1,1,8,8,18,18
+"605","five3fournine",3,3,33, 5, 5, 5, 5, 1, 4,10,13,"fiv","nin", 5, 9,5,5,9,9,59,59
+"606","2xcckljnjz98mjjscfjsxsevenqhxrqvqmbvhzgkc",2,8,28, 1, 1,12,12,22,26,22,26,"sev","sev", 7, 7,2,2,7,7,27,27
+"607","sixtwo66469",6,9,69, 7, 7,11,11, 1, 3, 4, 6,"six","two", 6, 2,6,6,9,9,69,69
+"608","79four5eight",7,5,75, 1, 1, 7, 7, 3, 6, 8,12,"fou","eig", 4, 8,7,7,8,8,78,78
+"609","jxqktt47",4,7,47, 7, 7, 8, 8,NA,NA,NA,NA,NA,NA,NA,NA,4,4,7,7,47,47
+"610","eight36",3,6,36, 6, 6, 7, 7, 1, 5, 1, 5,"eig","eig", 8, 8,8,8,6,6,86,86
+"611","rsjlmlj5oneightc",5,5,55, 8, 8, 8, 8, 9,11,11,15,"one","eig", 1, 8,5,5,8,8,58,58
+"612","xczzpjknphtspmh7eightvfzjjk2five",7,2,72,16,16,28,28,17,21,29,32,"eig","fiv", 8, 5,7,7,5,5,75,75
+"613","kmznfcxhsn8fivethreexnineone2",8,2,82,11,11,29,29,12,15,26,28,"fiv","one", 5, 1,8,8,2,2,82,82
+"614","four6six",6,6,66, 5, 5, 5, 5, 1, 4, 6, 8,"fou","six", 4, 6,4,4,6,6,46,46
+"615","2hhnine627",2,7,27, 1, 1,10,10, 4, 7, 4, 7,"nin","nin", 9, 9,2,2,7,7,27,27
+"616","eightnine1vkdpgvxgm",1,1,11,10,10,10,10, 1, 5, 6, 9,"eig","nin", 8, 9,8,8,1,1,81,81
+"617","8three6pvtqmfdxdkxps",8,6,86, 1, 1, 7, 7, 2, 6, 2, 6,"thr","thr", 3, 3,8,8,6,6,86,86
+"618","7frnthree",7,7,77, 1, 1, 1, 1, 5, 9, 5, 9,"thr","thr", 3, 3,7,7,3,3,73,73
+"619","78tworhldxeighttphp",7,8,78, 1, 1, 2, 2, 3, 5,11,15,"two","eig", 2, 8,7,7,8,8,78,78
+"620","dcmv6vvfbzjdtphbpssjnnqdmrgzgkfdveightwov",6,6,66, 5, 5, 5, 5,34,38,38,40,"eig","two", 8, 2,6,6,2,2,62,62
+"621","zsbmctdseven1snxmqxzgsix9",1,9,19,13,13,25,25, 8,12,22,24,"sev","six", 7, 6,7,7,9,9,79,79
+"622","lxtwo4sevenxsix",4,4,44, 6, 6, 6, 6, 3, 5,13,15,"two","six", 2, 6,2,2,6,6,26,26
+"623","tkdkqfpj5eightq8two447",5,7,57, 9, 9,22,22,10,14,17,19,"eig","two", 8, 2,5,5,7,7,57,57
+"624","seven1onesixfivest",1,1,11, 6, 6, 6, 6, 1, 5,13,16,"sev","fiv", 7, 5,7,7,5,5,75,75
+"625","45six5sevenseven",4,5,45, 1, 1, 6, 6, 3, 5,12,16,"six","sev", 6, 7,4,4,7,7,47,47
+"626","jpxxdjphzskpbrllninexmmmdxrznzthreecvsmjssmfxczhm5",5,5,55,50,50,50,50,17,20,31,35,"nin","thr", 9, 3,9,9,5,5,95,95
+"627","4flhfqlphfcnn9sevenx3",4,3,43, 1, 1,21,21,15,19,15,19,"sev","sev", 7, 7,4,4,3,3,43,43
+"628","16ttrmgqninefsgvkt5four",1,5,15, 1, 1,19,19, 9,12,20,23,"nin","fou", 9, 4,1,1,4,4,14,14
+"629","3snfkm",3,3,33, 1, 1, 1, 1,NA,NA,NA,NA,NA,NA,NA,NA,3,3,3,3,33,33
+"630","6threetwoglgkbqjlsn4fivehcgfour",6,4,64, 1, 1,20,20, 2, 6,28,31,"thr","fou", 3, 4,6,6,4,4,64,64
+"631","ninesixfive1ninelgdmhkqrvn",1,1,11,12,12,12,12, 1, 4,13,16,"nin","nin", 9, 9,9,9,9,9,99,99
+"632","two3pxvlsheight",3,3,33, 4, 4, 4, 4, 1, 3,11,15,"two","eig", 2, 8,2,2,8,8,28,28
+"633","two51",5,1,51, 4, 4, 5, 5, 1, 3, 1, 3,"two","two", 2, 2,2,2,1,1,21,21
+"634","sixninezkbfbxgzznlgtpxgcpzvgkczdbfive8three",8,8,88,38,38,38,38, 1, 3,39,43,"six","thr", 6, 3,6,6,3,3,63,63
+"635","fourjljzqgbsthreeqjdgsqpspnsixxnglmkss5m",5,5,55,39,39,39,39, 1, 4,28,30,"fou","six", 4, 6,4,4,5,5,45,45
+"636","32sevenctqtqrqlsfourfoursixrcjztxx",3,2,32, 1, 1, 2, 2, 3, 7,25,27,"sev","six", 7, 6,3,3,6,6,36,36
+"637","8qlccjngpt",8,8,88, 1, 1, 1, 1,NA,NA,NA,NA,NA,NA,NA,NA,8,8,8,8,88,88
+"638","2eight58five",2,8,28, 1, 1, 8, 8, 2, 6, 9,12,"eig","fiv", 8, 5,2,2,5,5,25,25
+"639","1ninesevenxtlbrq6",1,6,16, 1, 1,17,17, 2, 5, 6,10,"nin","sev", 9, 7,1,1,6,6,16,16
+"640","9fivevkmm8tgxfkzvgq",9,8,98, 1, 1,10,10, 2, 5, 2, 5,"fiv","fiv", 5, 5,9,9,8,8,98,98
+"641","53txg",5,3,53, 1, 1, 2, 2,NA,NA,NA,NA,NA,NA,NA,NA,5,5,3,3,53,53
+"642","3xqmjvxkcbjf2",3,2,32, 1, 1,13,13,NA,NA,NA,NA,NA,NA,NA,NA,3,3,2,2,32,32
+"643","2fhndgqnqd5",2,5,25, 1, 1,11,11,NA,NA,NA,NA,NA,NA,NA,NA,2,2,5,5,25,25
+"644","2vnrpjdb6four79",2,9,29, 1, 1,15,15,10,13,10,13,"fou","fou", 4, 4,2,2,9,9,29,29
+"645","7four5",7,5,75, 1, 1, 6, 6, 2, 5, 2, 5,"fou","fou", 4, 4,7,7,5,5,75,75
+"646","foursix5hdcg489ninerncnk",5,9,59, 8, 8,15,15, 1, 4,16,19,"fou","nin", 4, 9,4,4,9,9,49,49
+"647","6s2jd",6,2,62, 1, 1, 3, 3,NA,NA,NA,NA,NA,NA,NA,NA,6,6,2,2,62,62
+"648","fournine8ninejn6rkknh5",8,5,85, 9, 9,22,22, 1, 4,10,13,"fou","nin", 4, 9,4,4,5,5,45,45
+"649","fcfxflzv7seven7",7,7,77, 9, 9,15,15,10,14,10,14,"sev","sev", 7, 7,7,7,7,7,77,77
+"650","1fournineqzknrvfhdxfoureight4seveneightwobr",1,4,14, 1, 1,29,29, 2, 5,39,41,"fou","two", 4, 2,1,1,2,2,12,12
+"651","1two3",1,3,13, 1, 1, 5, 5, 2, 4, 2, 4,"two","two", 2, 2,1,1,3,3,13,13
+"652","twombl5",5,5,55, 7, 7, 7, 7, 1, 3, 1, 3,"two","two", 2, 2,2,2,5,5,25,25
+"653","fourzjh9six",9,9,99, 8, 8, 8, 8, 1, 4, 9,11,"fou","six", 4, 6,4,4,6,6,46,46
+"654","1ljrvbrqpcchb",1,1,11, 1, 1, 1, 1,NA,NA,NA,NA,NA,NA,NA,NA,1,1,1,1,11,11
+"655","11rvqfmcxgg",1,1,11, 1, 1, 2, 2,NA,NA,NA,NA,NA,NA,NA,NA,1,1,1,1,11,11
+"656","fiveoneggjpmdt2t",2,2,22,15,15,15,15, 1, 4, 5, 7,"fiv","one", 5, 1,5,5,2,2,52,52
+"657","nnjdzhdrkvhpxnprlfrhxpbtpbdxm1xfshdr",1,1,11,30,30,30,30,NA,NA,NA,NA,NA,NA,NA,NA,1,1,1,1,11,11
+"658","five39threehhrhsrhhqkjt9",3,9,39, 5, 5,24,24, 1, 4, 7,11,"fiv","thr", 5, 3,5,5,9,9,59,59
+"659","hm8nine",8,8,88, 3, 3, 3, 3, 4, 7, 4, 7,"nin","nin", 9, 9,8,8,9,9,89,89
+"660","3ldckgksm48xc2seven8gbzfq",3,8,38, 1, 1,20,20,15,19,15,19,"sev","sev", 7, 7,3,3,8,8,38,38
+"661","sixqpcqjzqxsjhr7",7,7,77,16,16,16,16, 1, 3, 1, 3,"six","six", 6, 6,6,6,7,7,67,67
+"662","kthreethreelmjfour485",4,5,45,19,19,21,21, 2, 6,15,18,"thr","fou", 3, 4,3,3,5,5,35,35
+"663","mnggrsbbnh1",1,1,11,11,11,11,11,NA,NA,NA,NA,NA,NA,NA,NA,1,1,1,1,11,11
+"664","xfn5",5,5,55, 4, 4, 4, 4,NA,NA,NA,NA,NA,NA,NA,NA,5,5,5,5,55,55
+"665","qzlxtczqlvninekjnbnonefcbqqgfmqf66xpvjgfzjgxvjrcqmzx",6,6,66,33,33,34,34,11,14,20,22,"nin","one", 9, 1,9,9,6,6,96,96
+"666","krsfvctzfhonejxtqbbnd7eight",7,7,77,22,22,22,22,11,13,23,27,"one","eig", 1, 8,1,1,8,8,18,18
+"667","tjhgbtqtwoljone9",9,9,99,16,16,16,16, 8,10,13,15,"two","one", 2, 1,2,2,9,9,29,29
+"668","mdfntzfpg1fiveninecvxrfnine2",1,2,12,10,10,28,28,11,14,24,27,"fiv","nin", 5, 9,1,1,2,2,12,12
+"669","7hcrxzc",7,7,77, 1, 1, 1, 1,NA,NA,NA,NA,NA,NA,NA,NA,7,7,7,7,77,77
+"670","6two6plgrmbnine9sdbvgtnj",6,9,69, 1, 1,16,16, 2, 4,12,15,"two","nin", 2, 9,6,6,9,9,69,69
+"671","threenine4fthstfjzzp",4,4,44,10,10,10,10, 1, 5, 6, 9,"thr","nin", 3, 9,3,3,4,4,34,34
+"672","6eighteight9npghczggthreectqssdtp",6,9,69, 1, 1,12,12, 2, 6,21,25,"eig","thr", 8, 3,6,6,3,3,63,63
+"673","flc4gtqsjmrddx8eightseven",4,8,48, 4, 4,15,15,16,20,21,25,"eig","sev", 8, 7,4,4,7,7,47,47
+"674","threeone1oneone7",1,7,17, 9, 9,16,16, 1, 5,13,15,"thr","one", 3, 1,3,3,7,7,37,37
+"675","gfbfjzltcjfkkrsprgtpfive4",4,4,44,25,25,25,25,21,24,21,24,"fiv","fiv", 5, 5,5,5,4,4,54,54
+"676","sixrdzp2onesevenrqrtldnq4c",2,4,24, 8, 8,25,25, 1, 3,12,16,"six","sev", 6, 7,6,6,4,4,64,64
+"677","sevenktwo3threeeightthreenhnmpdmlqjnvl",3,3,33,10,10,10,10, 1, 5,21,25,"sev","thr", 7, 3,7,7,3,3,73,73
+"678","4eight82717",4,7,47, 1, 1,11,11, 2, 6, 2, 6,"eig","eig", 8, 8,4,4,7,7,47,47
+"679","nrhqqkmkeightthreenzqbgcphoneseven7",7,7,77,35,35,35,35, 9,13,30,34,"eig","sev", 8, 7,8,8,7,7,87,87
+"680","twoprrgggznzffour5bbrdsvtgkkrbl5nlrkpjmnbzgsbtl",5,5,55,18,18,32,32, 1, 3,14,17,"two","fou", 2, 4,2,2,5,5,25,25
+"681","28pvjrszmrdntp4nqdnhkdrtwoxr",2,4,24, 1, 1,15,15,24,26,24,26,"two","two", 2, 2,2,2,2,2,22,22
+"682","sixsix9five4",9,4,94, 7, 7,12,12, 1, 3, 8,11,"six","fiv", 6, 5,6,6,4,4,64,64
+"683","lxchg91threethree74",9,4,94, 6, 6,19,19, 8,12,13,17,"thr","thr", 3, 3,9,9,4,4,94,94
+"684","6bmxblxdkghqdjqgqbrqtxknvdsevenztgspsfh83",6,3,63, 1, 1,41,41,27,31,27,31,"sev","sev", 7, 7,6,6,3,3,63,63
+"685","39bsspvhslzkmrnzxtlxsbhk4",3,4,34, 1, 1,25,25,NA,NA,NA,NA,NA,NA,NA,NA,3,3,4,4,34,34
+"686","74seveneight9ninedgzgjdvxgvrnfz",7,9,79, 1, 1,13,13, 3, 7,14,17,"sev","nin", 7, 9,7,7,9,9,79,79
+"687","fourxvvqsfktptjbsb69",6,9,69,19,19,20,20, 1, 4, 1, 4,"fou","fou", 4, 4,4,4,9,9,49,49
+"688","rxsevenfive5vx9",5,9,59,12,12,15,15, 3, 7, 8,11,"sev","fiv", 7, 5,7,7,9,9,79,79
+"689","72six7",7,7,77, 1, 1, 6, 6, 3, 5, 3, 5,"six","six", 6, 6,7,7,7,7,77,77
+"690","five5lcxv2jvsssxqjtmzclfdfourfive",5,2,52, 5, 5,10,10, 1, 4,30,33,"fiv","fiv", 5, 5,5,5,5,5,55,55
+"691","87three9",8,9,89, 1, 1, 8, 8, 3, 7, 3, 7,"thr","thr", 3, 3,8,8,9,9,89,89
+"692","6rckksfour413331",6,1,61, 1, 1,16,16, 7,10, 7,10,"fou","fou", 4, 4,6,6,1,1,61,61
+"693","33gtz",3,3,33, 1, 1, 2, 2,NA,NA,NA,NA,NA,NA,NA,NA,3,3,3,3,33,33
+"694","xkmxtvzhgxqqmknn9pzhgjxqseight",9,9,99,17,17,17,17,26,30,26,30,"eig","eig", 8, 8,9,9,8,8,98,98
+"695","8threefivedrtlgrnqfouroneq",8,8,88, 1, 1, 1, 1, 2, 6,23,25,"thr","one", 3, 1,8,8,1,1,81,81
+"696","6snzkxjcfive62dqtqmtwoxnine",6,2,62, 1, 1,14,14, 9,12,24,27,"fiv","nin", 5, 9,6,6,9,9,69,69
+"697","zxtjclonefour1eight5eight1",1,1,11,14,14,26,26, 7, 9,21,25,"one","eig", 1, 8,1,1,1,1,11,11
+"698","qlffthreeseven2three",2,2,22,15,15,15,15, 5, 9,16,20,"thr","thr", 3, 3,3,3,3,3,33,33
+"699","xfppngbg5six3two8nine",5,8,58, 9, 9,17,17,10,12,18,21,"six","nin", 6, 9,5,5,9,9,59,59
+"700","ninesevensevencfhppvhdnfour8",8,8,88,28,28,28,28, 1, 4,24,27,"nin","fou", 9, 4,9,9,8,8,98,98
+"701","xhvnm1",1,1,11, 6, 6, 6, 6,NA,NA,NA,NA,NA,NA,NA,NA,1,1,1,1,11,11
+"702","9threecbdccktrkfourfour9twoneqd",9,9,99, 1, 1,24,24, 2, 6,27,29,"thr","one", 3, 1,9,9,1,1,91,91
+"703","1five4fivenine",1,4,14, 1, 1, 6, 6, 2, 5,11,14,"fiv","nin", 5, 9,1,1,9,9,19,19
+"704","jcscpdtzk757nine8",7,8,78,10,10,17,17,13,16,13,16,"nin","nin", 9, 9,7,7,8,8,78,78
+"705","sevenninesixxkzzzbfour2three",2,2,22,23,23,23,23, 1, 5,24,28,"sev","thr", 7, 3,7,7,3,3,73,73
+"706","sixthreetwovfqxtbvcrrjtwo3four9",3,9,39,26,26,31,31, 1, 3,27,30,"six","fou", 6, 4,6,6,9,9,69,69
+"707","nzdjhtlqfnxmrzvgrzkfmm7mhmvbbxfd",7,7,77,23,23,23,23,NA,NA,NA,NA,NA,NA,NA,NA,7,7,7,7,77,77
+"708","3seven2eight99",3,9,39, 1, 1,14,14, 2, 6, 8,12,"sev","eig", 7, 8,3,3,9,9,39,39
+"709","two6nineljvxs5eightseven3",6,3,63, 4, 4,25,25, 1, 3,20,24,"two","sev", 2, 7,2,2,3,3,23,23
+"710","55fivezgbmcdpv",5,5,55, 1, 1, 2, 2, 3, 6, 3, 6,"fiv","fiv", 5, 5,5,5,5,5,55,55
+"711","hkgvvrtrtwopjbqhtts8seven",8,8,88,20,20,20,20, 9,11,21,25,"two","sev", 2, 7,2,2,7,7,27,27
+"712","c138",1,8,18, 2, 2, 4, 4,NA,NA,NA,NA,NA,NA,NA,NA,1,1,8,8,18,18
+"713","mnrnhqtzthreesnnj2",2,2,22,18,18,18,18, 9,13, 9,13,"thr","thr", 3, 3,3,3,2,2,32,32
+"714","81",8,1,81, 1, 1, 2, 2,NA,NA,NA,NA,NA,NA,NA,NA,8,8,1,1,81,81
+"715","qscxbblvsxsgtcpr4cphmxgmbrb",4,4,44,17,17,17,17,NA,NA,NA,NA,NA,NA,NA,NA,4,4,4,4,44,44
+"716","4six2mrvdpxqvhngrrzhjdjfp",4,2,42, 1, 1, 5, 5, 2, 4, 2, 4,"six","six", 6, 6,4,4,2,2,42,42
+"717","4tmrlmdfivefivethree7",4,7,47, 1, 1,21,21, 8,11,16,20,"fiv","thr", 5, 3,4,4,7,7,47,47
+"718","363",3,3,33, 1, 1, 3, 3,NA,NA,NA,NA,NA,NA,NA,NA,3,3,3,3,33,33
+"719","8488one",8,8,88, 1, 1, 4, 4, 5, 7, 5, 7,"one","one", 1, 1,8,8,1,1,81,81
+"720","827pcxnhpk",8,7,87, 1, 1, 3, 3,NA,NA,NA,NA,NA,NA,NA,NA,8,8,7,7,87,87
+"721","ckbdqdvhdd4hrb9nnghltwo",4,9,49,11,11,15,15,21,23,21,23,"two","two", 2, 2,4,4,2,2,42,42
+"722","5onecjjfdfrxppqkhrpthree5lr4",5,4,54, 1, 1,28,28, 2, 4,20,24,"one","thr", 1, 3,5,5,4,4,54,54
+"723","62lvlsp2sixfive5",6,5,65, 1, 1,16,16, 9,11,12,15,"six","fiv", 6, 5,6,6,5,5,65,65
+"724","czxfkhcbvcdhdzx2",2,2,22,16,16,16,16,NA,NA,NA,NA,NA,NA,NA,NA,2,2,2,2,22,22
+"725","jzdgngb68",6,8,68, 8, 8, 9, 9,NA,NA,NA,NA,NA,NA,NA,NA,6,6,8,8,68,68
+"726","fourtwo18pxkttcr8four",1,8,18, 8, 8,17,17, 1, 4,18,21,"fou","fou", 4, 4,4,4,4,4,44,44
+"727","bkttjvvmxvzkhmxtpqrxxhslstwo6five22",6,2,62,29,29,35,35,26,28,30,33,"two","fiv", 2, 5,2,2,2,2,22,22
+"728","four26mcvb2fivepone",2,2,22, 5, 5,11,11, 1, 4,17,19,"fou","one", 4, 1,4,4,1,1,41,41
+"729","dzptwo5ninejgjrfour",5,5,55, 7, 7, 7, 7, 4, 6,16,19,"two","fou", 2, 4,2,2,4,4,24,24
+"730","nrhqqnjfour9four",9,9,99,12,12,12,12, 8,11,13,16,"fou","fou", 4, 4,4,4,4,4,44,44
+"731","ffoneightpxp41six",4,1,41,13,13,14,14, 3, 5,15,17,"one","six", 1, 6,1,1,6,6,16,16
+"732","threeninehzmrh8dzvmpgrhsv",8,8,88,15,15,15,15, 1, 5, 6, 9,"thr","nin", 3, 9,3,3,8,8,38,38
+"733","5onefour5",5,5,55, 1, 1, 9, 9, 2, 4, 5, 8,"one","fou", 1, 4,5,5,5,5,55,55
+"734","jdl5fourtwo8",5,8,58, 4, 4,12,12, 5, 8, 9,11,"fou","two", 4, 2,5,5,8,8,58,58
+"735","threefour8seventwo1seven",8,1,81,10,10,19,19, 1, 5,20,24,"thr","sev", 3, 7,3,3,7,7,37,37
+"736","lvkjd6five6fxkfthxkgmfour6",6,6,66, 6, 6,26,26, 7,10,22,25,"fiv","fou", 5, 4,6,6,6,6,66,66
+"737","three3seventhreepbsgc",3,3,33, 6, 6, 6, 6, 1, 5,12,16,"thr","thr", 3, 3,3,3,3,3,33,33
+"738","7threethree6fgmfgcv6glrk",7,6,76, 1, 1,20,20, 2, 6, 7,11,"thr","thr", 3, 3,7,7,6,6,76,76
+"739","nine3five",3,3,33, 5, 5, 5, 5, 1, 4, 6, 9,"nin","fiv", 9, 5,9,9,5,5,95,95
+"740","54one9",5,9,59, 1, 1, 6, 6, 3, 5, 3, 5,"one","one", 1, 1,5,5,9,9,59,59
+"741","jhvqhrvqfrfgpdrh3three5",3,5,35,17,17,23,23,18,22,18,22,"thr","thr", 3, 3,3,3,5,5,35,35
+"742","3psztbfour4",3,4,34, 1, 1,11,11, 7,10, 7,10,"fou","fou", 4, 4,3,3,4,4,34,34
+"743","nlffive1nxcqpfour232",1,2,12, 8, 8,20,20, 4, 7,14,17,"fiv","fou", 5, 4,5,5,2,2,52,52
+"744","3threetwosgsbdjnt",3,3,33, 1, 1, 1, 1, 2, 6, 7, 9,"thr","two", 3, 2,3,3,2,2,32,32
+"745","dtfstb1qhggj",1,1,11, 7, 7, 7, 7,NA,NA,NA,NA,NA,NA,NA,NA,1,1,1,1,11,11
+"746","qnnp9twojdg4kfzvtbsevenfour",9,4,94, 5, 5,12,12, 6, 8,24,27,"two","fou", 2, 4,9,9,4,4,94,94
+"747","qfnmdkfkpndd36sixsixfourseven",3,6,36,13,13,14,14,15,17,25,29,"six","sev", 6, 7,3,3,7,7,37,37
+"748","8seven7oneseven9x4five",8,4,84, 1, 1,18,18, 2, 6,19,22,"sev","fiv", 7, 5,8,8,5,5,85,85
+"749","4847onetgmsbjjqhtfiveksmmlftk",4,7,47, 1, 1, 4, 4, 5, 7,18,21,"one","fiv", 1, 5,4,4,5,5,45,45
+"750","fivesixlklrnhtdfg3",3,3,33,18,18,18,18, 1, 4, 5, 7,"fiv","six", 5, 6,5,5,3,3,53,53
+"751","cpcqone1pnxkhrkdhhzheightlpb5three",1,5,15, 8, 8,29,29, 5, 7,30,34,"one","thr", 1, 3,1,1,3,3,13,13
+"752","eighttwo6",6,6,66, 9, 9, 9, 9, 1, 5, 6, 8,"eig","two", 8, 2,8,8,6,6,86,86
+"753","seven2fourfourvfzxqbh7",2,7,27, 6, 6,22,22, 1, 5,11,14,"sev","fou", 7, 4,7,7,7,7,77,77
+"754","frf1fivesix3snnlpgpc7",1,7,17, 4, 4,21,21, 5, 8, 9,11,"fiv","six", 5, 6,1,1,7,7,17,17
+"755","svtvfcsevenhszznbzpfiveeight2",2,2,22,29,29,29,29, 7,11,24,28,"sev","eig", 7, 8,7,7,2,2,72,72
+"756","lqpqzthree5mcmzpqlxkgpssix",5,5,55,11,11,11,11, 6,10,24,26,"thr","six", 3, 6,3,3,6,6,36,36
+"757","9sltfzqsczpjbndmqbccgmq",9,9,99, 1, 1, 1, 1,NA,NA,NA,NA,NA,NA,NA,NA,9,9,9,9,99,99
+"758","5six9fourxppzkgbj6",5,6,56, 1, 1,18,18, 2, 4, 6, 9,"six","fou", 6, 4,5,5,6,6,56,56
+"759","8dqhklnxseven1",8,1,81, 1, 1,14,14, 9,13, 9,13,"sev","sev", 7, 7,8,8,1,1,81,81
+"760","3two4",3,4,34, 1, 1, 5, 5, 2, 4, 2, 4,"two","two", 2, 2,3,3,4,4,34,34
+"761","ktvlhmq3xzmcztbplxlqzpqmoneightffd",3,3,33, 8, 8, 8, 8,25,27,27,31,"one","eig", 1, 8,3,3,8,8,38,38
+"762","76dklx7two8nine5vgvh",7,5,75, 1, 1,16,16, 8,10,12,15,"two","nin", 2, 9,7,7,5,5,75,75
+"763","xmgjgfz4",4,4,44, 8, 8, 8, 8,NA,NA,NA,NA,NA,NA,NA,NA,4,4,4,4,44,44
+"764","two7tcnceight9",7,9,79, 4, 4,14,14, 1, 3, 9,13,"two","eig", 2, 8,2,2,9,9,29,29
+"765","ninecvfgpbrqcgvplt32six",3,2,32,19,19,20,20, 1, 4,21,23,"nin","six", 9, 6,9,9,6,6,96,96
+"766","g3rcbzqxnjllqoneklpbjzbqbseven",3,3,33, 2, 2, 2, 2,14,16,26,30,"one","sev", 1, 7,3,3,7,7,37,37
+"767","svkf8ggdnmeighthhjlz3four",8,3,83, 5, 5,21,21,11,15,22,25,"eig","fou", 8, 4,8,8,4,4,84,84
+"768","hfdb44zqjmxbrft3qrpgvjngc1",4,1,41, 5, 5,26,26,NA,NA,NA,NA,NA,NA,NA,NA,4,4,1,1,41,41
+"769","dzsbnsrg35tm",3,5,35, 9, 9,10,10,NA,NA,NA,NA,NA,NA,NA,NA,3,3,5,5,35,35
+"770","qchpdcg2",2,2,22, 8, 8, 8, 8,NA,NA,NA,NA,NA,NA,NA,NA,2,2,2,2,22,22
+"771","9775fcg91",9,1,91, 1, 1, 9, 9,NA,NA,NA,NA,NA,NA,NA,NA,9,9,1,1,91,91
+"772","gdrhdgmfdk77eight",7,7,77,11,11,12,12,13,17,13,17,"eig","eig", 8, 8,7,7,8,8,78,78
+"773","14bsixthreeseven",1,4,14, 1, 1, 2, 2, 4, 6,12,16,"six","sev", 6, 7,1,1,7,7,17,17
+"774","two1twoninepkkvhlzlt3",1,3,13, 4, 4,21,21, 1, 3, 8,11,"two","nin", 2, 9,2,2,3,3,23,23
+"775","kvslhphhj9fourvljqbfive",9,9,99,10,10,10,10,11,14,20,23,"fou","fiv", 4, 5,9,9,5,5,95,95
+"776","8nc6",8,6,86, 1, 1, 4, 4,NA,NA,NA,NA,NA,NA,NA,NA,8,8,6,6,86,86
+"777","qg7six",7,7,77, 3, 3, 3, 3, 4, 6, 4, 6,"six","six", 6, 6,7,7,6,6,76,76
+"778","7vkgv8",7,8,78, 1, 1, 6, 6,NA,NA,NA,NA,NA,NA,NA,NA,7,7,8,8,78,78
+"779","td5fivefive",5,5,55, 3, 3, 3, 3, 4, 7, 8,11,"fiv","fiv", 5, 5,5,5,5,5,55,55
+"780","xvfour8jttrsvvjkkdxxzjsl",8,8,88, 7, 7, 7, 7, 3, 6, 3, 6,"fou","fou", 4, 4,4,4,8,8,48,48
+"781","7qbgdfkj4fourfivenmqtfmgeight",7,4,74, 1, 1, 9, 9,10,13,25,29,"fou","eig", 4, 8,7,7,8,8,78,78
+"782","eightfourdzxpfggzxcqrmtxnggchlqtwokcnrdhqf1",1,1,11,43,43,43,43, 1, 5,32,34,"eig","two", 8, 2,8,8,1,1,81,81
+"783","lbhcptlfhflgthreefive9cpprdlbv",9,9,99,22,22,22,22,13,17,18,21,"thr","fiv", 3, 5,3,3,9,9,39,39
+"784","nine7941cfxnxszfivebm",7,1,71, 5, 5, 8, 8, 1, 4,16,19,"nin","fiv", 9, 5,9,9,5,5,95,95
+"785","ninenhgpj7fourfour9",7,9,79,10,10,19,19, 1, 4,15,18,"nin","fou", 9, 4,9,9,9,9,99,99
+"786","456xg",4,6,46, 1, 1, 3, 3,NA,NA,NA,NA,NA,NA,NA,NA,4,4,6,6,46,46
+"787","ninethreesqdp11four32lgdl",1,2,12,14,14,21,21, 1, 4,16,19,"nin","fou", 9, 4,9,9,2,2,92,92
+"788","38trrgt7",3,7,37, 1, 1, 8, 8,NA,NA,NA,NA,NA,NA,NA,NA,3,3,7,7,37,37
+"789","tnhhxlm3rvzvxmmcgpxm",3,3,33, 8, 8, 8, 8,NA,NA,NA,NA,NA,NA,NA,NA,3,3,3,3,33,33
+"790","oneqtmg25snbgzfhtkq8hdlvszrclcsrhqsdn",2,8,28, 8, 8,20,20, 1, 3, 1, 3,"one","one", 1, 1,1,1,8,8,18,18
+"791","3cjndzmkfx",3,3,33, 1, 1, 1, 1,NA,NA,NA,NA,NA,NA,NA,NA,3,3,3,3,33,33
+"792","clxvdv7seven",7,7,77, 7, 7, 7, 7, 8,12, 8,12,"sev","sev", 7, 7,7,7,7,7,77,77
+"793","five6three1",6,1,61, 5, 5,11,11, 1, 4, 6,10,"fiv","thr", 5, 3,5,5,1,1,51,51
+"794","8sixfour36seven9mlxmrx7",8,7,87, 1, 1,23,23, 2, 4,11,15,"six","sev", 6, 7,8,8,7,7,87,87
+"795","vdrk27jnrbrvdrnine2nvnlkcszoneightchk",2,2,22, 5, 5,19,19,15,18,30,34,"nin","eig", 9, 8,2,2,8,8,28,28
+"796","67drgjqrqdktplq",6,7,67, 1, 1, 2, 2,NA,NA,NA,NA,NA,NA,NA,NA,6,6,7,7,67,67
+"797","36pprvngxrrjtnpffmrxxdl",3,6,36, 1, 1, 2, 2,NA,NA,NA,NA,NA,NA,NA,NA,3,3,6,6,36,36
+"798","hkkrgxtpvzzmcrfcbcjzbpnvls88hrxl",8,8,88,27,27,28,28,NA,NA,NA,NA,NA,NA,NA,NA,8,8,8,8,88,88
+"799","b4jkeightsevenmxkdpvdpt857",4,7,47, 2, 2,26,26, 5, 9,10,14,"eig","sev", 8, 7,4,4,7,7,47,47
+"800","6eighteight2four",6,2,62, 1, 1,12,12, 2, 6,13,16,"eig","fou", 8, 4,6,6,4,4,64,64
+"801","eights73five",7,3,73, 7, 7, 8, 8, 1, 5, 9,12,"eig","fiv", 8, 5,8,8,5,5,85,85
+"802","fiveslpjvzjlpvzone41nine",4,1,41,19,19,20,20, 1, 4,21,24,"fiv","nin", 5, 9,5,5,9,9,59,59
+"803","smnmlrxx7",7,7,77, 9, 9, 9, 9,NA,NA,NA,NA,NA,NA,NA,NA,7,7,7,7,77,77
+"804","onesixfive4",4,4,44,11,11,11,11, 1, 3, 7,10,"one","fiv", 1, 5,1,1,4,4,14,14
+"805","8s75eightone",8,5,85, 1, 1, 4, 4, 5, 9,10,12,"eig","one", 8, 1,8,8,1,1,81,81
+"806","1fivecpqsxm",1,1,11, 1, 1, 1, 1, 2, 5, 2, 5,"fiv","fiv", 5, 5,1,1,5,5,15,15
+"807","99743ninesix",9,3,93, 1, 1, 5, 5, 6, 9,10,12,"nin","six", 9, 6,9,9,6,6,96,96
+"808","twopzflcvxsgzn1v8",1,8,18,15,15,17,17, 1, 3, 1, 3,"two","two", 2, 2,2,2,8,8,28,28
+"809","9three49",9,9,99, 1, 1, 8, 8, 2, 6, 2, 6,"thr","thr", 3, 3,9,9,9,9,99,99
+"810","two2sevenf8sixvdpxzgxbmkrz2",2,2,22, 4, 4,27,27, 1, 3,12,14,"two","six", 2, 6,2,2,2,2,22,22
+"811","sevenfive6shhbqhgqqhstdrnfxsjtjvnine",6,6,66,10,10,10,10, 1, 5,33,36,"sev","nin", 7, 9,7,7,9,9,79,79
+"812","kzqsvn29s",2,9,29, 7, 7, 8, 8,NA,NA,NA,NA,NA,NA,NA,NA,2,2,9,9,29,29
+"813","threenlrrhz4ttqljvr",4,4,44,12,12,12,12, 1, 5, 1, 5,"thr","thr", 3, 3,3,3,4,4,34,34
+"814","qx9sfdx",9,9,99, 3, 3, 3, 3,NA,NA,NA,NA,NA,NA,NA,NA,9,9,9,9,99,99
+"815","nhsbgsvvp7",7,7,77,10,10,10,10,NA,NA,NA,NA,NA,NA,NA,NA,7,7,7,7,77,77
+"816","876eightfivetprjjbxhzbfpqgltt1",8,1,81, 1, 1,30,30, 4, 8, 9,12,"eig","fiv", 8, 5,8,8,1,1,81,81
+"817","six3xdjtphrm1pbjvjfn",3,1,31, 4, 4,13,13, 1, 3, 1, 3,"six","six", 6, 6,6,6,1,1,61,61
+"818","nflcpmjpt6six9two6xvbmbm",6,6,66,10,10,18,18,11,13,15,17,"six","two", 6, 2,6,6,6,6,66,66
+"819","fmlglbgmhvseven4nnkkgcmbv9chmthxvztgsevenbtzs",4,9,49,16,16,26,26,11,15,37,41,"sev","sev", 7, 7,7,7,7,7,77,77
+"820","7bkmchf4five",7,4,74, 1, 1, 8, 8, 9,12, 9,12,"fiv","fiv", 5, 5,7,7,5,5,75,75
+"821","xgglktnbeight183twonine",1,3,13,14,14,16,16, 9,13,20,23,"eig","nin", 8, 9,8,8,9,9,89,89
+"822","onecbpdv9",9,9,99, 9, 9, 9, 9, 1, 3, 1, 3,"one","one", 1, 1,1,1,9,9,19,19
+"823","fhhmddrnlnkvlb5drtcbrjprzcqlj7mgspc",5,7,57,15,15,30,30,NA,NA,NA,NA,NA,NA,NA,NA,5,5,7,7,57,57
+"824","7threexkfjklvzcfourtnrgmpveightfour8",7,8,78, 1, 1,36,36, 2, 6,32,35,"thr","fou", 3, 4,7,7,8,8,78,78
+"825","6rhmcblhfourtwo3two",6,3,63, 1, 1,16,16, 9,12,17,19,"fou","two", 4, 2,6,6,2,2,62,62
+"826","one4fiveonenine",4,4,44, 4, 4, 4, 4, 1, 3,12,15,"one","nin", 1, 9,1,1,9,9,19,19
+"827","slksfchvlgblninefszfbksddgvd4",4,4,44,29,29,29,29,13,16,13,16,"nin","nin", 9, 9,9,9,4,4,94,94
+"828","four742sbseven3lk",7,3,73, 5, 5,15,15, 1, 4,10,14,"fou","sev", 4, 7,4,4,3,3,43,43
+"829","8qbchrfldtvppv6fourzfivez",8,6,86, 1, 1,15,15,16,19,21,24,"fou","fiv", 4, 5,8,8,5,5,85,85
+"830","ninephsmnnvsfour1",1,1,11,17,17,17,17, 1, 4,13,16,"nin","fou", 9, 4,9,9,1,1,91,91
+"831","one5kvcrtnc5sixonehjfxnsixfqhzjj",5,5,55, 4, 4,12,12, 1, 3,24,26,"one","six", 1, 6,1,1,6,6,16,16
+"832","8drgrzngh",8,8,88, 1, 1, 1, 1,NA,NA,NA,NA,NA,NA,NA,NA,8,8,8,8,88,88
+"833","16eight8rczbjmblhn",1,8,18, 1, 1, 8, 8, 3, 7, 3, 7,"eig","eig", 8, 8,1,1,8,8,18,18
+"834","threejpgjbpfdbvgdpftwo96",9,6,96,23,23,24,24, 1, 5,20,22,"thr","two", 3, 2,3,3,6,6,36,36
+"835","sfkhvjgd2smgfkr9two27",2,7,27, 9, 9,21,21,17,19,17,19,"two","two", 2, 2,2,2,7,7,27,27
+"836","threeqpdeight3",3,3,33,14,14,14,14, 1, 5, 9,13,"thr","eig", 3, 8,3,3,3,3,33,33
+"837","threesevenxblrmqkvzvrbhsix4",4,4,44,27,27,27,27, 1, 5,24,26,"thr","six", 3, 6,3,3,4,4,34,34
+"838","9seven2vlhsninenvptdvmrpzbrlpfhfnl",9,2,92, 1, 1, 7, 7, 2, 6,12,15,"sev","nin", 7, 9,9,9,9,9,99,99
+"839","xkjpdpgsrtvlfg1eight",1,1,11,15,15,15,15,16,20,16,20,"eig","eig", 8, 8,1,1,8,8,18,18
+"840","seven254",2,4,24, 6, 6, 8, 8, 1, 5, 1, 5,"sev","sev", 7, 7,7,7,4,4,74,74
+"841","three8fnmcfhrdtjdlpfqlqhgx",8,8,88, 6, 6, 6, 6, 1, 5, 1, 5,"thr","thr", 3, 3,3,3,8,8,38,38
+"842","21bkjv54s8",2,8,28, 1, 1,10,10,NA,NA,NA,NA,NA,NA,NA,NA,2,2,8,8,28,28
+"843","82ddfour6vcggxhlmpfivesix",8,6,86, 1, 1, 9, 9, 5, 8,23,25,"fou","six", 4, 6,8,8,6,6,86,86
+"844","cdsbgtpqthreefivel8nine",8,8,88,19,19,19,19, 9,13,20,23,"thr","nin", 3, 9,3,3,9,9,39,39
+"845","5five5cksct7bvjbtdjkcz",5,7,57, 1, 1,12,12, 2, 5, 2, 5,"fiv","fiv", 5, 5,5,5,7,7,57,57
+"846","64fhm",6,4,64, 1, 1, 2, 2,NA,NA,NA,NA,NA,NA,NA,NA,6,6,4,4,64,64
+"847","tqk5",5,5,55, 4, 4, 4, 4,NA,NA,NA,NA,NA,NA,NA,NA,5,5,5,5,55,55
+"848","3mhzkhtfzscpgfctfskdn2five",3,2,32, 1, 1,22,22,23,26,23,26,"fiv","fiv", 5, 5,3,3,5,5,35,35
+"849","cvmvthreez8fivegvcbsxj35nfxdshqz",8,5,85,11,11,24,24, 5, 9,12,15,"thr","fiv", 3, 5,3,3,5,5,35,35
+"850","sevenqlqmkhdjpmsjrtggqzfive35scmnfpmhmp",3,5,35,28,28,29,29, 1, 5,24,27,"sev","fiv", 7, 5,7,7,5,5,75,75
+"851","sixfive2",2,2,22, 8, 8, 8, 8, 1, 3, 4, 7,"six","fiv", 6, 5,6,6,2,2,62,62
+"852","6sevensvqhhfivetwo",6,6,66, 1, 1, 1, 1, 2, 6,16,18,"sev","two", 7, 2,6,6,2,2,62,62
+"853","eightthree84",8,4,84,11,11,12,12, 1, 5, 6,10,"eig","thr", 8, 3,8,8,4,4,84,84
+"854","82six8",8,8,88, 1, 1, 6, 6, 3, 5, 3, 5,"six","six", 6, 6,8,8,8,8,88,88
+"855","8bbhrkzgtg59cpgdvb",8,9,89, 1, 1,12,12,NA,NA,NA,NA,NA,NA,NA,NA,8,8,9,9,89,89
+"856","11three3hfjkvmsl",1,3,13, 1, 1, 8, 8, 3, 7, 3, 7,"thr","thr", 3, 3,1,1,3,3,13,13
+"857","qdljkm792",7,2,72, 7, 7, 9, 9,NA,NA,NA,NA,NA,NA,NA,NA,7,7,2,2,72,72
+"858","eightgq5xgskvtpgmhxsnhzlqhnksxflvx",5,5,55, 8, 8, 8, 8, 1, 5, 1, 5,"eig","eig", 8, 8,8,8,5,5,85,85
+"859","ghdhv1seventhree55fourthreemrlhq",1,5,15, 6, 6,18,18, 7,11,23,27,"sev","thr", 7, 3,1,1,3,3,13,13
+"860","oneonethree3zm",3,3,33,12,12,12,12, 1, 3, 7,11,"one","thr", 1, 3,1,1,3,3,13,13
+"861","3twobsxqfsfnine",3,3,33, 1, 1, 1, 1, 2, 4,12,15,"two","nin", 2, 9,3,3,9,9,39,39
+"862","eightsbznkpzsqqtpxfhlfr5",5,5,55,24,24,24,24, 1, 5, 1, 5,"eig","eig", 8, 8,8,8,5,5,85,85
+"863","sevenchs2twoeight",2,2,22, 9, 9, 9, 9, 1, 5,13,17,"sev","eig", 7, 8,7,7,8,8,78,78
+"864","ninezjtxp7bpzdgtoneeightoneighth",7,7,77,10,10,10,10, 1, 4,27,31,"nin","eig", 9, 8,9,9,8,8,98,98
+"865","fmkbvzzgvl46fiveoneightqn",4,6,46,11,11,12,12,13,16,19,23,"fiv","eig", 5, 8,4,4,8,8,48,48
+"866","kvsonevxtmmxnfour4lpxjrbcfoursixp",4,4,44,18,18,18,18, 4, 6,30,32,"one","six", 1, 6,1,1,6,6,16,16
+"867","391onelktkfd1three2twonels",3,2,32, 1, 1,19,19, 4, 6,22,24,"one","one", 1, 1,3,3,1,1,31,31
+"868","pn2",2,2,22, 3, 3, 3, 3,NA,NA,NA,NA,NA,NA,NA,NA,2,2,2,2,22,22
+"869","3cmsmfvjchflngkrbtsfrblltwo",3,3,33, 1, 1, 1, 1,25,27,25,27,"two","two", 2, 2,3,3,2,2,32,32
+"870","eightfour8ninesix29",8,9,89,10,10,19,19, 1, 5,15,17,"eig","six", 8, 6,8,8,9,9,89,89
+"871","dpdvnonefour2eightbzzrvthmkgfcdv5",2,5,25,13,13,33,33, 6, 8,14,18,"one","eig", 1, 8,1,1,5,5,15,15
+"872","59sfiverboneone3",5,3,53, 1, 1,16,16, 4, 7,13,15,"fiv","one", 5, 1,5,5,3,3,53,53
+"873","6xrqq1",6,1,61, 1, 1, 6, 6,NA,NA,NA,NA,NA,NA,NA,NA,6,6,1,1,61,61
+"874","9bczfbfbhkntmdmseven68",9,8,98, 1, 1,22,22,16,20,16,20,"sev","sev", 7, 7,9,9,8,8,98,98
+"875","npqm35qszmptx",3,5,35, 5, 5, 6, 6,NA,NA,NA,NA,NA,NA,NA,NA,3,3,5,5,35,35
+"876","fivepkdlmonefivesixz252",2,2,22,21,21,23,23, 1, 4,17,19,"fiv","six", 5, 6,5,5,2,2,52,52
+"877","dzrtwonetbbv9twovrsp",9,9,99,13,13,13,13, 4, 6,14,16,"two","two", 2, 2,2,2,2,2,22,22
+"878","fpkfourfivendkhz6five",6,6,66,17,17,17,17, 4, 7,18,21,"fou","fiv", 4, 5,4,4,5,5,45,45
+"879","86dknvgcnmcslmztwo3",8,3,83, 1, 1,19,19,16,18,16,18,"two","two", 2, 2,8,8,3,3,83,83
+"880","fivetxrrzjpb6tqseightjthnhn",6,6,66,13,13,13,13, 1, 4,17,21,"fiv","eig", 5, 8,5,5,8,8,58,58
+"881","362zhtxdgvcdgnzv55",3,5,35, 1, 1,18,18,NA,NA,NA,NA,NA,NA,NA,NA,3,3,5,5,35,35
+"882","eightsevenbllbgvdonethreeprglpjhxhqfdn6csnghrtl",6,6,66,39,39,39,39, 1, 5,21,25,"eig","thr", 8, 3,8,8,6,6,86,86
+"883","5fourc",5,5,55, 1, 1, 1, 1, 2, 5, 2, 5,"fou","fou", 4, 4,5,5,4,4,54,54
+"884","8fournine3svdlh5sevenoneighttsq",8,5,85, 1, 1,16,16, 2, 5,24,28,"fou","eig", 4, 8,8,8,8,8,88,88
+"885","eightjkqmgljpprcpblvrthreeseven8fourone7",8,7,87,32,32,40,40, 1, 5,37,39,"eig","one", 8, 1,8,8,7,7,87,87
+"886","vqrqlhmb9seven231vbfzrrstwohjvdjgg",9,1,91, 9, 9,17,17,10,14,25,27,"sev","two", 7, 2,9,9,2,2,92,92
+"887","kk1foursixeight849",1,9,19, 3, 3,18,18, 4, 7,11,15,"fou","eig", 4, 8,1,1,9,9,19,19
+"888","seven13ttbnlr21",1,1,11, 6, 6,15,15, 1, 5, 1, 5,"sev","sev", 7, 7,7,7,1,1,71,71
+"889","jfgsksrrkjsixsixthreesixfourrbxqzdhc9",9,9,99,37,37,37,37,11,13,25,28,"six","fou", 6, 4,6,6,9,9,69,69
+"890","3fiveeightqbndjdg6pmftqshone",3,6,36, 1, 1,18,18, 2, 5,26,28,"fiv","one", 5, 1,3,3,1,1,31,31
+"891","nineoneseventkdpztbkk83two4",8,4,84,22,22,27,27, 1, 4,24,26,"nin","two", 9, 2,9,9,4,4,94,94
+"892","cjdbxhpzr87eight",8,7,87,10,10,11,11,12,16,12,16,"eig","eig", 8, 8,8,8,8,8,88,88
+"893","twosevenkkdhf86sevendzhvkrttjljr",8,6,86,14,14,15,15, 1, 3,16,20,"two","sev", 2, 7,2,2,7,7,27,27
+"894","67cdltmnbkktzseightsix7two",6,7,67, 1, 1,23,23,15,19,24,26,"eig","two", 8, 2,6,6,2,2,62,62
+"895","three44zqtglqcffrkmhsgjfive",4,4,44, 6, 6, 7, 7, 1, 5,24,27,"thr","fiv", 3, 5,3,3,5,5,35,35
+"896","twoonenbf74three9tthsvmngcx",7,9,79,10,10,17,17, 1, 3,12,16,"two","thr", 2, 3,2,2,9,9,29,29
+"897","lvrnpvmvgvnnonesix5",5,5,55,19,19,19,19,13,15,16,18,"one","six", 1, 6,1,1,5,5,15,15
+"898","nchcfxxphmnqbhfourxnine52sixj",5,2,52,24,24,25,25,15,18,26,28,"fou","six", 4, 6,4,4,6,6,46,46
+"899","fourqpvngjszftg88seven",8,8,88,16,16,17,17, 1, 4,18,22,"fou","sev", 4, 7,4,4,7,7,47,47
+"900","xgzmv133zvjmlfqhcmjbqzfntkjtpdjlkmv",1,3,13, 6, 6, 8, 8,NA,NA,NA,NA,NA,NA,NA,NA,1,1,3,3,13,13
+"901","fivejxc4threebzqbhrldsf",4,4,44, 8, 8, 8, 8, 1, 4, 9,13,"fiv","thr", 5, 3,5,5,3,3,53,53
+"902","glvtpvnsevenqvrtcgjkhkcsix1seven",1,1,11,27,27,27,27, 8,12,28,32,"sev","sev", 7, 7,7,7,7,7,77,77
+"903","sjeightwo4fivesevensixnqxsjckfive",4,4,44,10,10,10,10, 3, 7,30,33,"eig","fiv", 8, 5,8,8,5,5,85,85
+"904","z5",5,5,55, 2, 2, 2, 2,NA,NA,NA,NA,NA,NA,NA,NA,5,5,5,5,55,55
+"905","jxxhsmdvkglljhxzxljqz9zplmslcfdxxljtwosixkjxlsrfcx",9,9,99,22,22,22,22,36,38,39,41,"two","six", 2, 6,9,9,6,6,96,96
+"906","fiversdslrkcqclzb7zdzlbllfkvphfqhnfour",7,7,77,18,18,18,18, 1, 4,35,38,"fiv","fou", 5, 4,5,5,4,4,54,54
+"907","five1hpdncfpzhdxrhnv4lblgthree7snj",1,7,17, 5, 5,31,31, 1, 4,26,30,"fiv","thr", 5, 3,5,5,7,7,57,57
+"908","8scqf",8,8,88, 1, 1, 1, 1,NA,NA,NA,NA,NA,NA,NA,NA,8,8,8,8,88,88
+"909","threepcfkrhstmsbfvqxsxrctwo185six",1,5,15,28,28,30,30, 1, 5,31,33,"thr","six", 3, 6,3,3,6,6,36,36
+"910","7lqvpqxbjrv9nine985",7,5,75, 1, 1,19,19,13,16,13,16,"nin","nin", 9, 9,7,7,5,5,75,75
+"911","eight16jvfqcgbmhdgdltxz9",1,9,19, 6, 6,24,24, 1, 5, 1, 5,"eig","eig", 8, 8,8,8,9,9,89,89
+"912","three8vncqf9",8,9,89, 6, 6,12,12, 1, 5, 1, 5,"thr","thr", 3, 3,3,3,9,9,39,39
+"913","zrzp9sevenxthpsxtdninebmnhgrkdjqqjfffourblbkch",9,9,99, 5, 5, 5, 5, 6,10,37,40,"sev","fou", 7, 4,9,9,4,4,94,94
+"914","fiveseven25snpsnjgnfl",2,5,25,10,10,11,11, 1, 4, 5, 9,"fiv","sev", 5, 7,5,5,5,5,55,55
+"915","ninefourxrtdlb1threefivefive1rbqzfbxtst",1,1,11,15,15,29,29, 1, 4,25,28,"nin","fiv", 9, 5,9,9,1,1,91,91
+"916","three8three7five41",8,1,81, 6, 6,18,18, 1, 5,13,16,"thr","fiv", 3, 5,3,3,1,1,31,31
+"917","tcnvsevenz45fngtjljh",4,5,45,11,11,12,12, 5, 9, 5, 9,"sev","sev", 7, 7,7,7,5,5,75,75
+"918","txvpst1",1,1,11, 7, 7, 7, 7,NA,NA,NA,NA,NA,NA,NA,NA,1,1,1,1,11,11
+"919","eighthrlbmtk4nssknqmxjvjnqsqlfivekzrphrtwo",4,4,44,13,13,13,13, 1, 5,40,42,"eig","two", 8, 2,8,8,2,2,82,82
+"920","two492ninekcjvllckdtkp",4,2,42, 4, 4, 6, 6, 1, 3, 7,10,"two","nin", 2, 9,2,2,9,9,29,29
+"921","48vlvmkcvbsfoursix8",4,8,48, 1, 1,19,19,12,15,16,18,"fou","six", 4, 6,4,4,8,8,48,48
+"922","eight28sixsix3nine45",2,5,25, 6, 6,20,20, 1, 5,15,18,"eig","nin", 8, 9,8,8,5,5,85,85
+"923","jkm8hhqfclneightjlpsnck8dcvlvgkrfprflsvlh",8,8,88, 4, 4,24,24,12,16,12,16,"eig","eig", 8, 8,8,8,8,8,88,88
+"924","4zxjqlfn",4,4,44, 1, 1, 1, 1,NA,NA,NA,NA,NA,NA,NA,NA,4,4,4,4,44,44
+"925","fivebpqfjtcmlsixfour48onejqhzgtftrvkknngf",4,8,48,21,21,22,22, 1, 4,23,25,"fiv","one", 5, 1,5,5,1,1,51,51
+"926","dkfour7fivezzsjdbnvgninefivenine5",7,5,75, 7, 7,33,33, 3, 6,29,32,"fou","nin", 4, 9,4,4,5,5,45,45
+"927","twoxjqldtk91eightneight",9,1,91,11,11,12,12, 1, 3,19,23,"two","eig", 2, 8,2,2,8,8,28,28
+"928","seven57177",5,7,57, 6, 6,10,10, 1, 5, 1, 5,"sev","sev", 7, 7,7,7,7,7,77,77
+"929","gpbqvlpxvnzgninefoureightthree5",5,5,55,31,31,31,31,13,16,26,30,"nin","thr", 9, 3,9,9,5,5,95,95
+"930","bzprbrninesnjpgqthreeeightsixtgmvrthfour4",4,4,44,41,41,41,41, 7,10,37,40,"nin","fou", 9, 4,9,9,4,4,94,94
+"931","83brtxx4zzxsxrcfivebzbxlsl",8,4,84, 1, 1, 8, 8,16,19,16,19,"fiv","fiv", 5, 5,8,8,5,5,85,85
+"932","threesevenninetwo8twoone",8,8,88,18,18,18,18, 1, 5,22,24,"thr","one", 3, 1,3,3,1,1,31,31
+"933","veightwochrmfrkrcppxkj4tvvzmhqjhnjvtq1threegtmfnnjpxb",4,1,41,23,23,38,38, 2, 6,39,43,"eig","thr", 8, 3,8,8,3,3,83,83
+"934","3zgqpvq9krslgjgkjmtbsbhbjg",3,9,39, 1, 1, 8, 8,NA,NA,NA,NA,NA,NA,NA,NA,3,3,9,9,39,39
+"935","4nine8mhfs67vhdjvsjrlz2",4,2,42, 1, 1,23,23, 2, 5, 2, 5,"nin","nin", 9, 9,4,4,2,2,42,42
+"936","nine659xrvhhnnbqq7",6,7,67, 5, 5,18,18, 1, 4, 1, 4,"nin","nin", 9, 9,9,9,7,7,97,97
+"937","bninetwoeight8fxntpdkrfp9eightnb",8,9,89,14,14,25,25, 2, 5,26,30,"nin","eig", 9, 8,9,9,8,8,98,98
+"938","qtwonecvbgxqfiveoneeight4five",4,4,44,25,25,25,25, 2, 4,26,29,"two","fiv", 2, 5,2,2,5,5,25,25
+"939","seven926",9,6,96, 6, 6, 8, 8, 1, 5, 1, 5,"sev","sev", 7, 7,7,7,6,6,76,76
+"940","shkkksn4onefivethree",4,4,44, 8, 8, 8, 8, 9,11,16,20,"one","thr", 1, 3,4,4,3,3,43,43
+"941","eightsevenqvfqmzqsfn1",1,1,11,21,21,21,21, 1, 5, 6,10,"eig","sev", 8, 7,8,8,1,1,81,81
+"942","sixdgjmtk5fivevqbxxdzrjqdtgnnffzmfqxzjdzhp",5,5,55,10,10,10,10, 1, 3,11,14,"six","fiv", 6, 5,6,6,5,5,65,65
+"943","stsjcmzbxt1",1,1,11,11,11,11,11,NA,NA,NA,NA,NA,NA,NA,NA,1,1,1,1,11,11
+"944","rvnone3three9twozchp26",3,6,36, 7, 7,22,22, 4, 6,14,16,"one","two", 1, 2,1,1,6,6,16,16
+"945","ninefmpkdlvzfivetwo1",1,1,11,20,20,20,20, 1, 4,17,19,"nin","two", 9, 2,9,9,1,1,91,91
+"946","four4one4vdpgp9lprtqjzmhk",4,9,49, 5, 5,15,15, 1, 4, 6, 8,"fou","one", 4, 1,4,4,9,9,49,49
+"947","15rpdhczznrzclfcsxdx41",1,1,11, 1, 1,22,22,NA,NA,NA,NA,NA,NA,NA,NA,1,1,1,1,11,11
+"948","seven36twopnvjdxrss5",3,5,35, 6, 6,20,20, 1, 5, 8,10,"sev","two", 7, 2,7,7,5,5,75,75
+"949","46ninenine",4,6,46, 1, 1, 2, 2, 3, 6, 7,10,"nin","nin", 9, 9,4,4,9,9,49,49
+"950","6jg8xtqfmjffdlfhzrn",6,8,68, 1, 1, 4, 4,NA,NA,NA,NA,NA,NA,NA,NA,6,6,8,8,68,68
+"951","2jsixfive573",2,3,23, 1, 1,12,12, 3, 5, 6, 9,"six","fiv", 6, 5,2,2,3,3,23,23
+"952","two8eight39fbqkdzseven9",8,9,89, 4, 4,23,23, 1, 3,18,22,"two","sev", 2, 7,2,2,9,9,29,29
+"953","3gnrg5",3,5,35, 1, 1, 6, 6,NA,NA,NA,NA,NA,NA,NA,NA,3,3,5,5,35,35
+"954","hlkk1",1,1,11, 5, 5, 5, 5,NA,NA,NA,NA,NA,NA,NA,NA,1,1,1,1,11,11
+"955","1sevenfive7",1,7,17, 1, 1,11,11, 2, 6, 7,10,"sev","fiv", 7, 5,1,1,7,7,17,17
+"956","72jvdqmlrddk",7,2,72, 1, 1, 2, 2,NA,NA,NA,NA,NA,NA,NA,NA,7,7,2,2,72,72
+"957","ninetwo8hzdninesixnjhgrcsttwo",8,8,88, 8, 8, 8, 8, 1, 4,27,29,"nin","two", 9, 2,9,9,2,2,92,92
+"958","23cxdccvvjrjfsixlcrmxjkeight",2,3,23, 1, 1, 2, 2,14,16,24,28,"six","eig", 6, 8,2,2,8,8,28,28
+"959","6brqjfjsix56nine3",6,3,63, 1, 1,17,17, 8,10,13,16,"six","nin", 6, 9,6,6,3,3,63,63
+"960","ninezveighttwogc5two",5,5,55,17,17,17,17, 1, 4,18,20,"nin","two", 9, 2,9,9,2,2,92,92
+"961","ninexskpsth5sevennine",5,5,55,12,12,12,12, 1, 4,18,21,"nin","nin", 9, 9,9,9,9,9,99,99
+"962","c7jmmjcv",7,7,77, 2, 2, 2, 2,NA,NA,NA,NA,NA,NA,NA,NA,7,7,7,7,77,77
+"963","89sixthreeeight71q",8,1,81, 1, 1,17,17, 3, 5,11,15,"six","eig", 6, 8,8,8,1,1,81,81
+"964","fivekccfngmxseven7onernfskqnqfive5",7,5,75,18,18,34,34, 1, 4,30,33,"fiv","fiv", 5, 5,5,5,5,5,55,55
+"965","sevensixone4hfhgs",4,4,44,12,12,12,12, 1, 5, 9,11,"sev","one", 7, 1,7,7,4,4,74,74
+"966","xq2jxddpdm3nine8ptqlm4",2,4,24, 3, 3,22,22,12,15,12,15,"nin","nin", 9, 9,2,2,4,4,24,24
+"967","smsevendj19fbqdjpznfourgqq6",1,6,16,10,10,27,27, 3, 7,20,23,"sev","fou", 7, 4,7,7,6,6,76,76
+"968","7147",7,7,77, 1, 1, 4, 4,NA,NA,NA,NA,NA,NA,NA,NA,7,7,7,7,77,77
+"969","znqbfmcpd4twoseven",4,4,44,10,10,10,10,11,13,14,18,"two","sev", 2, 7,4,4,7,7,47,47
+"970","fhcsmxtdx6",6,6,66,10,10,10,10,NA,NA,NA,NA,NA,NA,NA,NA,6,6,6,6,66,66
+"971","sxj2tcb92",2,2,22, 4, 4, 9, 9,NA,NA,NA,NA,NA,NA,NA,NA,2,2,2,2,22,22
+"972","6nine6",6,6,66, 1, 1, 6, 6, 2, 5, 2, 5,"nin","nin", 9, 9,6,6,6,6,66,66
+"973","qdfknmdzt88",8,8,88,10,10,11,11,NA,NA,NA,NA,NA,NA,NA,NA,8,8,8,8,88,88
+"974","66threebsndqlkrshfive5",6,5,65, 1, 1,22,22, 3, 7,18,21,"thr","fiv", 3, 5,6,6,5,5,65,65
+"975","eight7pckdhlqzrx24",7,4,74, 6, 6,18,18, 1, 5, 1, 5,"eig","eig", 8, 8,8,8,4,4,84,84
+"976","3ninevk",3,3,33, 1, 1, 1, 1, 2, 5, 2, 5,"nin","nin", 9, 9,3,3,9,9,39,39
+"977","sevennine3",3,3,33,10,10,10,10, 1, 5, 6, 9,"sev","nin", 7, 9,7,7,3,3,73,73
+"978","8one1rjtnhjx",8,1,81, 1, 1, 5, 5, 2, 4, 2, 4,"one","one", 1, 1,8,8,1,1,81,81
+"979","eightthree3ninekzhtlqsevenssprmrqhhgncrs",3,3,33,11,11,11,11, 1, 5,22,26,"eig","sev", 8, 7,8,8,7,7,87,87
+"980","6one8nlzxfxvr",6,8,68, 1, 1, 5, 5, 2, 4, 2, 4,"one","one", 1, 1,6,6,8,8,68,68
+"981","4cgm9fivethree",4,9,49, 1, 1, 5, 5, 6, 9,10,14,"fiv","thr", 5, 3,4,4,3,3,43,43
+"982","four77gxvdqztzzgbsxhntwortndzqzj",7,7,77, 5, 5, 6, 6, 1, 4,22,24,"fou","two", 4, 2,4,4,2,2,42,42
+"983","t8three335",8,5,85, 2, 2,10,10, 3, 7, 3, 7,"thr","thr", 3, 3,8,8,5,5,85,85
+"984","c2rjggzl",2,2,22, 2, 2, 2, 2,NA,NA,NA,NA,NA,NA,NA,NA,2,2,2,2,22,22
+"985","jjgjbqgbnz4gdsqk66991",4,1,41,11,11,21,21,NA,NA,NA,NA,NA,NA,NA,NA,4,4,1,1,41,41
+"986","ninezckbpsr9",9,9,99,12,12,12,12, 1, 4, 1, 4,"nin","nin", 9, 9,9,9,9,9,99,99
+"987","jb5sevenseven",5,5,55, 3, 3, 3, 3, 4, 8, 9,13,"sev","sev", 7, 7,5,5,7,7,57,57
+"988","one5nfdcvx",5,5,55, 4, 4, 4, 4, 1, 3, 1, 3,"one","one", 1, 1,1,1,5,5,15,15
+"989","1kbcmclhrh1onejzft",1,1,11, 1, 1,11,11,12,14,12,14,"one","one", 1, 1,1,1,1,1,11,11
+"990","fiveninefivedglztnjxblonehfive3",3,3,33,31,31,31,31, 1, 4,27,30,"fiv","fiv", 5, 5,5,5,3,3,53,53
+"991","6onesixh6onethree9",6,9,69, 1, 1,18,18, 2, 4,13,17,"one","thr", 1, 3,6,6,9,9,69,69
+"992","spdzhnt5tpzrkh1fxlnine4skgzdln",5,4,54, 8, 8,23,23,19,22,19,22,"nin","nin", 9, 9,5,5,4,4,54,54
+"993","1onenineqgzcq2eightwonh",1,2,12, 1, 1,14,14, 2, 4,19,21,"one","two", 1, 2,1,1,2,2,12,12
+"994","vfzvds826vtlrcg6rvseven",8,6,86, 7, 7,16,16,19,23,19,23,"sev","sev", 7, 7,8,8,7,7,87,87
+"995","vqmoneight9tknqtcsmb",9,9,99,11,11,11,11, 4, 6, 6,10,"one","eig", 1, 8,1,1,9,9,19,19
+"996","kqrcrqrqjbdeight7ckhr23",7,3,73,17,17,23,23,12,16,12,16,"eig","eig", 8, 8,8,8,3,3,83,83
+"997","oneeight2",2,2,22, 9, 9, 9, 9, 1, 3, 4, 8,"one","eig", 1, 8,1,1,2,2,12,12
+"998","8eightnhtqcggtxc6dfsfcjfpznmsthree",8,6,86, 1, 1,17,17, 2, 6,30,34,"eig","thr", 8, 3,8,8,3,3,83,83
+"999","sxfvfdkff8dvlmbdktsixmzpnxzmml2",8,2,82,10,10,31,31,19,21,19,21,"six","six", 6, 6,8,8,2,2,82,82
+"1000","9lgmxktj1frxl",9,1,91, 1, 1, 9, 9,NA,NA,NA,NA,NA,NA,NA,NA,9,9,1,1,91,91

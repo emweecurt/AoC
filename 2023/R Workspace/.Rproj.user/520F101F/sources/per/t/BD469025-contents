@@ -1,0 +1,273 @@
+library("openxlsx")
+library("tidyverse")
+
+# DATA LOAD/CLEAN -----------------------------
+# load in escel spreadsheet from Jess, must be in same directory as project workspace
+all_data = read.xlsx("partner matches.xlsx")
+matches = read.csv("final_matches_23_2.csv") 
+
+matches = matches %>% 
+  select(number, total_match)
+
+
+# Trim and clean data
+useful_data = all_data %>% 
+  left_join(matches, by = c('number')) %>% 
+  select(number, match, total_match, name, country, ship_intl, us_know,
+         sock_level, fiber_philo, colors,
+         read, bake, hike, sew, plants, sports, animals) %>% 
+  mutate(sock_level = case_when(sock_level == "First timer!" ~ 1, sock_level == "I can turn a heel with confidence." ~ 2,
+                                sock_level == "My sock box is full!" ~ 3, TRUE ~ 0),
+         fiber_philo = case_when(fiber_philo == "If it's yarn, I love it!" ~ "All", fiber_philo == "My socks might end up in the wash - superwash for me!" ~ "SW",
+                                 fiber_philo == "I love natural fibers - non-superwash for me!" ~ "NSW", TRUE ~ "N/A")) %>% 
+  separate(colors, c('color1', 'color2', 'color3', 'color4', 'color5'), sep = ',') %>% 
+  mutate(jewel = case_when(color1 == 'Jewel tones' ~ 1, color2 == 'Jewel tones' ~ 2, color3 == 'Jewel tones' ~ 3,
+                           color4 == 'Jewel tones' ~ 4, color5 == 'Jewel tones' ~ 5, TRUE ~ 0),
+         bright = case_when(color1 == 'Bright' ~ 1, color2 == 'Bright' ~ 2, color3 == 'Bright' ~ 3,
+                           color4 == 'Bright' ~ 4, color5 == 'Bright' ~ 5, TRUE ~ 0),
+         neutrals = case_when(color1 == 'Neutrals' ~ 1, color2 == 'Neutrals' ~ 2, color3 == 'Neutrals' ~ 3,
+                           color4 == 'Neutrals' ~ 4, color5 == 'Neutrals' ~ 5, TRUE ~ 0),
+         warm = case_when(color1 == 'Warm colors' ~ 1, color2 == 'Warm colors' ~ 2, color3 == 'Warm colors' ~ 3,
+                           color4 == 'Warm colors' ~ 4, color5 == 'Warm colors' ~ 5, TRUE ~ 0),
+         cool = case_when(color1 == 'Cool colors' ~ 1, color2 == 'Cool colors' ~ 2, color3 == 'Cool colors' ~ 3,
+                          color4 == 'Cool colors' ~ 4, color5 == 'Coolcolors' ~ 5, TRUE ~ 0)) %>% 
+  select(-color1, -color2, -color3, -color4, -color5)
+
+# filter down to people Jess hasn't matched
+unmatched = useful_data %>%
+  filter(is.na(match)) %>%
+  mutate(new_match = NA_character_,)
+
+# FUNCTIONS ------------------------------------
+
+# function for matching two people
+# takes two id numbers and assigns each as the other's partner in the "new_match" column of the unmatched df
+partner_match = function(num1, num2) {
+  unmatched[unmatched$number == num1,]$new_match <<- num2
+  unmatched[unmatched$number == num2,]$new_match <<- num1
+}
+
+# function for matching two people
+# takes two id numbers and assigns each as the other's partner in the "total_match" column of the unmatched df
+partner_match2 = function(num1, num2) {
+  combined[combined$number == num1,]$total_match <<- num2
+  combined[combined$number == num2,]$total_match <<- num1
+}
+
+# function for generating a similarity score between two people
+# takes two rows of unmatched and returns their similarity score
+sim_score = function(pers1, pers2) {
+  country_match = ifelse(pers1$country == pers2$country, 1, 0)
+  level_match = ifelse(pers1$sock_level == pers2$sock_level, 1, 0)
+  fiber_match = ifelse(pers1$fiber_philo == pers2$fiber_philo, 1, 0)
+  
+  colors1 = c(pers1$jewel, pers1$bright, pers1$neutrals, pers1$warm, pers1$cool)
+  colors2 = c(pers2$jewel, pers2$bright, pers2$neutrals, pers2$warm, pers2$cool)
+  
+  color_match = cor(colors1, colors2)
+    
+  hobby_match = 0
+  for (hobby in c('read', 'bake', 'hike', 'sew', 'plants', 'sports', 'animals')) {
+    pers1_hobby = as.character(ifelse(is.na(pers1[hobby]), '', pers1[hobby]))
+    pers2_hobby = as.character(ifelse(is.na(pers2[hobby]), '', pers2[hobby]))
+    if (pers1_hobby == pers2_hobby) {
+      hobby_match = hobby_match + 1
+    }
+  }
+  
+  return(level_match+fiber_match+color_match+(hobby_match/7))
+}
+
+# RUN SIM SCORES & AUTO MATCH ----------------------
+
+# filter down to subset of people to auto match
+still_unmatched = unmatched %>% 
+  filter(is.na(new_match),
+         country == 'United States',
+         ship_intl != "I would love to be paired with someone internationally!")
+
+# set up sim matrix
+sim_matrix = data.frame(matrix(ncol = nrow(still_unmatched), nrow = nrow(still_unmatched)))
+colnames(sim_matrix) = still_unmatched$number
+rownames(sim_matrix) = still_unmatched$number
+
+# populate sim matrix
+for (ind1 in still_unmatched$number) {
+  print(ind1)
+  for(ind2 in still_unmatched$number) {
+    sim = sim_score(filter(still_unmatched, number == ind1), filter(still_unmatched, number == ind2))
+    sim_matrix[as.character(ind1),as.character(ind2)] = sim
+  }
+}
+
+# convert sim matrix to dataframe and rename vars
+sim_df = as.data.frame(as.table(as.matrix(sim_matrix))) %>% 
+  mutate(pers1 = Var1, pers2 = Var2, sim = Freq) %>% 
+  select(-Var1, -Var2, -Freq)
+
+sim_df = sim_df %>%  
+  filter(pers1 != pers2) %>% 
+  arrange(-sim)
+
+matched_ids = c()
+
+# sort by sim and auto match
+for (i in 1:nrow(sim_df)) {
+  id1 = as.numeric(as.character(sim_df[i,]$pers1))
+  id2 = as.numeric(as.character(sim_df[i,]$pers2))
+  
+  if (all(!c(id1,id2) %in% matched_ids)) {
+    print(paste0("Matching ", id1, " and ", id2))
+    partner_match(id1, id2)
+    matched_ids = c(matched_ids, id1, id2)
+    if(length(matched_ids) >= nrow(sim_df)) {
+      break
+    }
+  }
+}
+
+# FINAL DATA CLEANING ------------------------------
+
+still_not_matched = unmatched %>% 
+  filter(is.na(new_match))
+
+new_matches = unmatched %>% 
+  select(number, new_match)
+
+email_trim = all_data %>% 
+  select(number, email)
+
+combined = useful_data %>% 
+  left_join(new_matches, by = 'number') %>% 
+  left_join(email_trim, by = 'number') 
+
+combined = combined %>% 
+  mutate(both = ifelse(!is.na(match) & !is.na(new_match), 1, 0),
+         neither = ifelse(is.na(match) & is.na(new_match), 1, 0), 
+         total_match = ifelse(is.na(match), new_match, match),
+         number = as.character(number))
+
+partners = combined %>% 
+  select(number = total_match, partner_name = name, partner_email = email)
+
+combined = combined %>% 
+  left_join(partners, by = 'number')
+
+final = combined_fixed %>% 
+  select(number, name, email, total_match, partner_name, partner_email)
+
+# TESTS -------------------------------------------
+
+# test each person has exactly one of match / new_match
+for (i in combined$number) {
+  if (i != filter(combined, combined$number == as.numeric(combined[i,]$total_match))$total_match){
+    print(paste0(i, " match not right"))
+  }
+}
+
+duplicates = combined %>% 
+  filter(duplicated(total_match))
+
+self_match = useful_data %>% 
+  filter(number == total_match)
+
+fixed_matches = still_unmatched %>% 
+  select(-new_match) %>% 
+  left_join(select(unmatched, number, new_match), by = c('number'))
+
+# check for same partners as 2022 -----------------
+matches_2022 = read.csv('final_matches_22.csv')
+
+useful_22 = matches_2022 %>% 
+  select(number, partner = total_match, name, email)
+
+useful_22$partner_name = NA_character_
+useful_22$partner_email = NA_character_
+for (i in useful_22$number) {
+  
+  useful_22[useful_22$number == i,]$partner_name = filter(useful_22, number == useful_22[useful_22$number == i,]$partner)$name
+  useful_22[useful_22$number == i,]$partner_email = filter(useful_22, number == useful_22[useful_22$number == i,]$partner)$email
+}
+
+useful_22 = useful_22 %>% 
+  mutate(to_name = partner_name, 
+         to_email = partner_email) %>% 
+  select(-partner_name, -partner_email)
+
+combined = combined %>% 
+  left_join(useful_22, by = c('email'))
+
+combined = combined %>% select(-name.y)
+
+combined = combined %>% 
+  mutate(same_to = ifelse(partner_email == to_email, 1, 0))
+
+# check for same partners as 2021 -----------------
+matches_2021 = read.xlsx("Responses.xlsx")
+
+useful_21 = matches_2021 %>% 
+  select(number = `Sending.to.Someone?`,
+         to = Partner.Sending.To, from = Partner.Receiving.From, 
+         name = `Let's.get.started.-.what's.your.full.name?`, 
+         email = `So.that.your.partner.can.get.in.touch.with.you,.we.need.some.contact.information..First.off,.what's.your.e-mail.address?`) %>% 
+  na.omit()
+
+useful_21$to_name = NA_character_
+useful_21$to_email = NA_character_
+useful_21$from_name = NA_character_
+useful_21$from_email = NA_character_
+for (i in useful_21$number) {
+  # useful_21[useful_21$number == i,]$to_name = filter(useful_21, number == useful_21[useful_21$number == i,]$to)$name
+  # useful_21[useful_21$number == i,]$to_email = filter(useful_21, number == useful_21[useful_21$number == i,]$to)$email
+  
+  useful_21[useful_21$number == i,]$from_name = filter(useful_21, number == useful_21[useful_21$number == i,]$from)$name
+  useful_21[useful_21$number == i,]$from_email = filter(useful_21, number == useful_21[useful_21$number == i,]$from)$email
+}
+
+combined = combined %>% 
+  left_join(select(all_data, number, email), by = c('number'))
+
+combined$partner_name = NA_character_
+combined$partner_email = NA_character_
+for(i in combined$number) {
+  # combined[combined$number == i,]$partner_name = filter(combined, number == combined[combined$number == i,]$to)$name
+  combined[combined$number == i,]$partner_email = filter(combined, number == combined[combined$number == i,]$to)$email
+}
+
+combined = combined %>% 
+  left_join(useful_21, by = c('email'))
+  
+combined = combined %>% select(-name.y)
+  
+combined = combined %>% 
+  mutate(same_to = ifelse(partner_email == to_email, 1, 0),
+         same_from = ifelse(partner_email == from_email, 1, 0))
+
+# check for same partners as 2020 -----------------
+matches_2020 = read.xlsx("PartnerMatching_mailmergeprep.xlsx")
+
+useful_20 = matches_2020 %>% 
+  select(number = `Sending.to.someone?`,
+         to = Partner.Sending.To, from = Partner.Receiving.From, 
+         name = Name, email = `E-mail`) %>% 
+  na.omit()
+
+useful_20$to_name = NA_character_
+useful_20$to_email = NA_character_
+useful_20$from_name = NA_character_
+useful_20$from_email = NA_character_
+for (i in useful_20$number) {
+  useful_20[useful_20$number == i,]$to_name = filter(useful_20, number == useful_20[useful_20$number == i,]$to)$name
+  useful_20[useful_20$number == i,]$to_email = filter(useful_20, number == useful_20[useful_20$number == i,]$to)$email
+  
+  useful_20[useful_20$number == i,]$from_name = filter(useful_20, number == useful_20[useful_20$number == i,]$from)$name
+  useful_20[useful_20$number == i,]$from_email = filter(useful_20, number == useful_20[useful_20$number == i,]$from)$email
+}
+
+combined_trim = combined %>% 
+  select(number = number.x, name = name.x, email, total_match, partner_name, partner_email) %>% 
+  left_join(useful_20, by = c('email')) %>% 
+  mutate(same_to = ifelse(partner_email == to_email, 1, 0),
+         same_from = ifelse(partner_email == from_email, 1, 0))
+
+

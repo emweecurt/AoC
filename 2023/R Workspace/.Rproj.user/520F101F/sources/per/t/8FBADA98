@@ -1,0 +1,26 @@
+{
+    "collab_server" : "",
+    "contents" : "",
+    "created" : 1701406684618.000,
+    "dirty" : false,
+    "encoding" : "UTF-8",
+    "folds" : "",
+    "hash" : "2909447712",
+    "id" : "8FBADA98",
+    "lastKnownWriteTime" : 1701419533,
+    "last_content_update" : 1701419533277,
+    "path" : "~/Documents/AoC/2023/AoC_2023/Day1.R",
+    "project_path" : "Day1.R",
+    "properties" : {
+        "cursorPosition" : "49,0",
+        "scrollLine" : "30",
+        "tempName" : "Untitled1"
+    },
+    "read_only" : false,
+    "read_only_alternatives" : [
+    ],
+    "relative_order" : 1,
+    "source_on_save" : false,
+    "source_window" : "",
+    "type" : "r_source"
+}
